@@ -366,6 +366,11 @@ export const DATA: ResumeData = {
       date: "2024",
     },
     {
+      issuer: "HP LIFE",
+      name: "Social Media Marketing",
+      date: "Oct 2026",
+    },
+    {
       issuer: "fondi Inc",
       name: "CEFR B2 Independent English Proficiency Certification",
       date: "Sep 2024",

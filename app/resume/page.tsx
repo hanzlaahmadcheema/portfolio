@@ -128,6 +128,8 @@ VERIFIED CERTIFICATIONS & CREDENTIALS
   * JavaScript Essentials 1 & 2 (Nov 2026)
   * C++ Essentials 2 (May 2025)
   * Introduction to IoT (2024)
+- Business & Marketing:
+  * HP LIFE: Social Media Marketing (Oct 2026)
 - Language Proficiency:
   * fondi Inc: CEFR B2 Independent English Proficiency Certification (Sep 2024)`;
 
@@ -658,6 +660,12 @@ export default function ResumePage() {
                     <li>JavaScript Essentials 1 &amp; 2 (Nov 2026)</li>
                     <li>C++ Essentials 2 (May 2025)</li>
                     <li>Introduction to IoT (2024)</li>
+                  </ul>
+                </div>
+                <div>
+                  <strong className="font-semibold text-slate-900 dark:text-slate-100 print:text-black">Business &amp; Marketing:</strong>
+                  <ul className="list-disc list-outside pl-4 space-y-0.5 mt-0.5">
+                    <li>HP LIFE: Social Media Marketing (Oct 2026)</li>
                   </ul>
                 </div>
                 <div>

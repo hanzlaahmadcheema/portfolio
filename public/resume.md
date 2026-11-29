@@ -87,7 +87,7 @@ Results-driven Full-Stack & Systems Software Engineer with 4+ years of hands-on 
 ## EDUCATION
 
 **Bachelor of Science in Computer Science (BSCS)**  
-*Riphah International University, Lahore, Pakistan* | Feb 2024 – Feb 2028  
+*Riphah International University, Lahore, Pakistan* | 2022 – 2026  
 - **Relevant Coursework:** Data Structures & Algorithms, Operating Systems, Database Systems, Computer Networks, Software Engineering, Object-Oriented Programming, Theory of Automata.
 
 ---
@@ -106,8 +106,10 @@ Results-driven Full-Stack & Systems Software Engineer with 4+ years of hands-on 
   - Networking Basics (Oct 2026)
   - Computer Hardware Basics (Oct 2026)
   - Operating Systems Basics (May 2026)
-  - JavaScript Essentials 1 & 2 (Nov 2026)
+  - JavaScript Essentials 1 & 2 (Jan & Feb 2026)
   - C++ Essentials 2 (May 2025)
   - Introduction to IoT (2024)
+- **Business & Marketing:**
+  - HP LIFE: Social Media Marketing (Oct 2026)
 - **Language & Communication:**
   - fondi Inc: CEFR B2 Independent English Proficiency Certification (Sep 2024)
