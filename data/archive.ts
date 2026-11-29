@@ -24,6 +24,30 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
     ]
   },
   {
+    "name": "agent-inbox",
+    "url": "https://github.com/hanzlaahmadcheema/agent-inbox",
+    "isPublic": true,
+    "language": "JavaScript",
+    "description": "API-key-protected Cloudflare Worker inbox: any agent can notify you, you reply, agents poll for your reply — with WhatsApp delivery.",
+    "topics": [
+      "agent-inbox",
+      "ai-agents",
+      "automation",
+      "cloudflare-kv",
+      "cloudflare-workers",
+      "github-actions",
+      "inbox",
+      "javascript",
+      "messaging",
+      "notifications",
+      "serverless",
+      "webhook",
+      "whatsapp",
+      "whatsapp-api",
+      "wrangler"
+    ]
+  },
+  {
     "name": "ajwa-mart",
     "url": "https://github.com/hanzlaahmadcheema/ajwa-mart",
     "isPublic": true,
