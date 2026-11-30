@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Dashboard from "./dashboard";
 import {
   ArrowLeft,
   BookOpen,
@@ -32,6 +33,8 @@ const DRIVE_FILES = [
   "Nord_Session_Notes_Detailed_25_Nov_2026.pdf",
   "Nord_Trial_Slides_25_Nov_2026.pptx",
   "Nord_Trial_Run_Sheet_25_Nov_2026.pdf",
+  "Nord_Session_2_Notes_01_Dec_2026.pdf",
+  "Nord_Session_2_Presentation_01_Dec_2026.pdf",
 ];
 
 const SESSIONS = [
@@ -345,6 +348,9 @@ export default function NordPage() {
             for your sessions in one place.
           </p>
         </header>
+
+        {/* Dashboard — sessions and prompts */}
+        <Dashboard />
 
         {/* Trial session */}
         <section className="p-4 sm:p-6 rounded-2xl bg-white/90 dark:bg-[#0B101D] border border-slate-200/90 dark:border-slate-800/80 shadow-sm space-y-4">
@@ -826,12 +832,16 @@ export default function NordPage() {
               Next session
             </h3>
             <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-              Hanzla will catch up with you on 30 November to confirm the
-              next session. The next session is tentatively planned for 1
-              December. From 7 December, regular sessions are planned in
-              Monday and Tuesday slots. If you would like extra time beyond
-              the booked sessions, extra hours are booked the same way,
-              through Freelancer, at $6 per hour.
+              The next session is on Tuesday 1 December — proposed 7:30–9:00
+              PM SGT (4:30–6:00 PM PKT). We will cover AI Agents and start
+              building your admin task tool: set up the project, decide the
+              tech stack and business rules together, create the five
+              documents one by one, and build it in phases. The two universal
+              prompts for this are at the top of this page — copy them and
+              paste them into ChatGPT when we start. From 7 December, regular
+              sessions are planned in Monday and Tuesday slots. If you would
+              like extra time beyond the booked sessions, extra hours are
+              booked the same way, through Freelancer, at $6 per hour.
             </p>
           </div>
         </section>
