@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import type { ReactNode } from "react";
 import {
   CalendarClock,
   Check,
@@ -11,8 +12,10 @@ import {
   Video,
 } from "lucide-react";
 
-const DRIVE_FOLDER_URL =
-  "https://drive.google.com/drive/folders/1IdjDPaAKcTYjRxCOGszmwVnL2HbvRNYm";
+const SESSION_1_FOLDER_URL =
+  "https://drive.google.com/drive/folders/1-kJu57RgzgBUAOK3UPWCNHqw5TG7yQOX";
+const SESSION_2_FOLDER_URL =
+  "https://drive.google.com/drive/folders/1KO9EllHBlB9aiEGKwUAOQBzz7aiO4R0h";
 
 const QUIZ_URL = "https://ha-reqforge.vercel.app/form/pub_v2s9tw77";
 
@@ -120,7 +123,11 @@ function PromptCard({
   );
 }
 
-export default function Dashboard() {
+export default function Dashboard({
+  session1Content,
+}: {
+  session1Content: ReactNode;
+}) {
   const [active, setActive] = useState<"1" | "2">("2");
 
   return (
@@ -166,143 +173,151 @@ export default function Dashboard() {
 
         {/* Session 1 panel */}
         {active === "1" && (
-          <div className="space-y-3">
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-600 dark:text-slate-400">
-              <span>Wednesday 25 November 2026</span>
-              <span>5:00 – 9:00 PM PKT / 8:00 PM – 12:00 midnight SGT</span>
-              <span>4 hours · discussion only</span>
+          <div className="space-y-4">
+            <div className="space-y-3">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-600 dark:text-slate-400">
+                <span>Wednesday 25 November 2026</span>
+                <span>Discussion session</span>
+              </div>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                We talked through the ideas in detail: what AI is, how a
+                chatbot differs from an agent, Hanzla&apos;s build method, how
+                to write good prompts, and the idea of an admin task tool you
+                could build one day. No app was created, started, or built.
+              </p>
+              <ul className="list-disc space-y-1.5 pl-5 text-sm text-slate-600 dark:text-slate-400">
+                <li>AI basics, chatbot vs agent, GitHub, open source and local models</li>
+                <li>Hanzla&apos;s build method — chatbot first, five documents, the phase loop</li>
+                <li>Prompting — 9 types of prompts, 10 techniques, and the 5-part formula</li>
+              </ul>
+              <div className="flex flex-wrap gap-2 pt-1">
+                <a
+                  href={SESSION_1_FOLDER_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono font-bold rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-sky-500 dark:hover:border-cyan-500 transition-colors"
+                >
+                  <Folder className="w-4 h-4" />
+                  Session 1 files in Drive
+                </a>
+                <a
+                  href={QUIZ_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono font-bold rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-sky-500 dark:hover:border-cyan-500 transition-colors"
+                >
+                  <ListChecks className="w-4 h-4" />
+                  Session 1 quiz — 20 questions
+                </a>
+              </div>
             </div>
-            <p className="text-sm text-slate-600 dark:text-slate-400">
-              We talked through the ideas in detail: what AI is, how a
-              chatbot differs from an agent, Hanzla&apos;s build method, how
-              to write good prompts, and the idea of an admin task tool you
-              could build one day. No app was created, started, or built.
-            </p>
-            <ul className="list-disc space-y-1.5 pl-5 text-sm text-slate-600 dark:text-slate-400">
-              <li>AI basics, chatbot vs agent, GitHub, open source and local models</li>
-              <li>Hanzla&apos;s build method — chatbot first, five documents, the phase loop</li>
-              <li>Prompting — 9 types of prompts, 10 techniques, and the 5-part formula</li>
-            </ul>
-            <div className="flex flex-wrap gap-2 pt-1">
-              <a
-                href={DRIVE_FOLDER_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono font-bold rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-sky-500 dark:hover:border-cyan-500 transition-colors"
-              >
-                <Folder className="w-4 h-4" />
-                Session 1 files in Drive
-              </a>
-              <a
-                href={QUIZ_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono font-bold rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-sky-500 dark:hover:border-cyan-500 transition-colors"
-              >
-                <ListChecks className="w-4 h-4" />
-                Session 1 quiz — 20 questions
-              </a>
-            </div>
+
+            {/* Session 1 details: plan, notes, setup */}
+            {session1Content}
           </div>
         )}
 
         {/* Session 2 panel */}
         {active === "2" && (
-          <div className="space-y-3">
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-600 dark:text-slate-400">
-              <span>Tuesday 1 December 2026</span>
-              <span>Proposed: 7:30 – 9:00 PM SGT / 4:30 – 6:00 PM PKT</span>
-              <span>1.5 hours · Google Meet</span>
+          <div className="space-y-4">
+            <div className="space-y-3">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-600 dark:text-slate-400">
+                <span>Tuesday 1 December 2026</span>
+                <span>Google Meet</span>
+              </div>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                This session is about AI Agents — and we start building your
+                admin task tool for real. You type everything yourself, and all
+                the code goes into your own GitHub.
+              </p>
+              <ol className="space-y-3">
+                <li className="text-sm text-slate-600 dark:text-slate-400">
+                  <span className="font-semibold text-slate-900 dark:text-white">
+                    1. Setup.
+                  </span>{" "}
+                  You create a new project in GitHub, a folder on your computer,
+                  and one dedicated ChatGPT project for this app. Then we give
+                  the chatbot the full context with the starter prompt below.
+                </li>
+                <li className="text-sm text-slate-600 dark:text-slate-400">
+                  <span className="font-semibold text-slate-900 dark:text-white">
+                    2. Decisions.
+                  </span>{" "}
+                  The chatbot asks us about the tech stack, the business rules,
+                  and the other things a good app needs — and we decide together.
+                  It never decides for you.
+                </li>
+                <li className="text-sm text-slate-600 dark:text-slate-400">
+                  <span className="font-semibold text-slate-900 dark:text-white">
+                    3. Documents.
+                  </span>{" "}
+                  The chatbot creates the five documents one by one — Project
+                  Charter, BRD, PRD, Technical Feasibility and Architecture
+                  Document, Product Execution Plan — and you save each one in
+                  the project folder.
+                </li>
+                <li className="text-sm text-slate-600 dark:text-slate-400">
+                  <span className="font-semibold text-slate-900 dark:text-white">
+                    4. Build.
+                  </span>{" "}
+                  One phase at a time: the agent builds it and writes a report,
+                  the chatbot checks the report for gaps, and then we move to
+                  the next phase.
+                </li>
+              </ol>
+              <div className="flex flex-wrap gap-2 pt-1">
+                <a
+                  href={SESSION_2_FOLDER_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono font-bold rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-sky-500 dark:hover:border-cyan-500 transition-colors"
+                >
+                  <FileText className="w-4 h-4" />
+                  Session 2 notes (PDF)
+                </a>
+                <a
+                  href={SESSION_2_FOLDER_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono font-bold rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-sky-500 dark:hover:border-cyan-500 transition-colors"
+                >
+                  <Video className="w-4 h-4" />
+                  Session 2 presentation (PDF)
+                </a>
+              </div>
             </div>
-            <p className="text-sm text-slate-600 dark:text-slate-400">
-              This session is about AI Agents — and we start building your
-              admin task tool for real. You type everything yourself, and all
-              the code goes into your own GitHub.
-            </p>
-            <ol className="space-y-3">
-              <li className="text-sm text-slate-600 dark:text-slate-400">
-                <span className="font-semibold text-slate-900 dark:text-white">
-                  1. Setup.
-                </span>{" "}
-                You create a new project in GitHub, a folder on your computer,
-                and one dedicated ChatGPT project for this app. Then we give
-                the chatbot the full context with the starter prompt below.
-              </li>
-              <li className="text-sm text-slate-600 dark:text-slate-400">
-                <span className="font-semibold text-slate-900 dark:text-white">
-                  2. Decisions.
-                </span>{" "}
-                The chatbot asks us about the tech stack, the business rules,
-                and the other things a good app needs — and we decide together.
-                It never decides for you.
-              </li>
-              <li className="text-sm text-slate-600 dark:text-slate-400">
-                <span className="font-semibold text-slate-900 dark:text-white">
-                  3. Documents.
-                </span>{" "}
-                The chatbot creates the five documents one by one — Project
-                Charter, BRD, PRD, Technical Feasibility and Architecture
-                Document, Product Execution Plan — and you save each one in
-                the project folder.
-              </li>
-              <li className="text-sm text-slate-600 dark:text-slate-400">
-                <span className="font-semibold text-slate-900 dark:text-white">
-                  4. Build.
-                </span>{" "}
-                One phase at a time: the agent builds it and writes a report,
-                the chatbot checks the report for gaps, and then we move to
-                the next phase.
-              </li>
-            </ol>
-            <div className="flex flex-wrap gap-2 pt-1">
-              <a
-                href={DRIVE_FOLDER_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono font-bold rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-sky-500 dark:hover:border-cyan-500 transition-colors"
-              >
-                <FileText className="w-4 h-4" />
-                Session 2 notes (PDF)
-              </a>
-              <a
-                href={DRIVE_FOLDER_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono font-bold rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-sky-500 dark:hover:border-cyan-500 transition-colors"
-              >
-                <Video className="w-4 h-4" />
-                Session 2 presentation (PDF)
-              </a>
+
+            {/* Universal prompts — Session 2 only */}
+            <div className="space-y-4 pt-2">
+              <div>
+                <h3 className="text-sm font-bold font-mono text-slate-900 dark:text-white">
+                  Your prompts — for every app
+                </h3>
+                <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
+                  These two prompts work for every app you build, not just this
+                  one. Press{" "}
+                  <span className="font-semibold text-slate-900 dark:text-white">
+                    Copy prompt
+                  </span>{" "}
+                  and paste it into ChatGPT when we start. The first one plans
+                  the app with you; the second one runs the build, one phase at
+                  a time.
+                </p>
+              </div>
+
+              <PromptCard
+                title="Prompt 1 — Start of every app"
+                detail="Paste this into ChatGPT when you start a new app. It asks you about the app, asks whether you are technical or not, and then creates the five documents one by one."
+                text={PROMPT_1}
+              />
+              <PromptCard
+                title="Prompt 2 — The phase loop"
+                detail="Paste this into ChatGPT with the agent's report after every phase. It checks for gaps, asks you about any decision needed, and then writes the next phase."
+                text={PROMPT_2}
+              />
             </div>
           </div>
         )}
-      </section>
-
-      {/* Universal prompts */}
-      <section className="p-4 sm:p-6 rounded-2xl bg-white/90 dark:bg-[#0B101D] border border-slate-200/90 dark:border-slate-800/80 shadow-sm space-y-4">
-        <div className="flex items-center gap-2">
-          <Copy className="w-5 h-5 text-sky-600 dark:text-cyan-400" />
-          <h2 className="text-base sm:text-lg font-bold font-mono text-slate-900 dark:text-white">
-            Your prompts — for every app
-          </h2>
-        </div>
-        <p className="text-sm text-slate-600 dark:text-slate-400">
-          These two prompts work for every app you build, not just this one.
-          Press <span className="font-semibold text-slate-900 dark:text-white">Copy prompt</span> and
-          paste it into ChatGPT when we start. The first one plans the app
-          with you; the second one runs the build, one phase at a time.
-        </p>
-
-        <PromptCard
-          title="Prompt 1 — Start of every app"
-          detail="Paste this into ChatGPT when you start a new app. It asks you about the app, asks whether you are technical or not, and then creates the five documents one by one."
-          text={PROMPT_1}
-        />
-        <PromptCard
-          title="Prompt 2 — The phase loop"
-          detail="Paste this into ChatGPT with the agent's report after every phase. It checks for gaps, asks you about any decision needed, and then writes the next phase."
-          text={PROMPT_2}
-        />
       </section>
     </div>
   );

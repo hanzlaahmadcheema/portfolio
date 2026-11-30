@@ -4,14 +4,10 @@ import Dashboard from "./dashboard";
 import {
   ArrowLeft,
   BookOpen,
-  CalendarClock,
   CheckCircle2,
   ExternalLink,
-  FileText,
-  Folder,
   ListChecks,
   Mail,
-  Video,
 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -23,19 +19,6 @@ export const metadata: Metadata = {
     follow: false,
   },
 };
-
-const MEET_URL = "https://meet.google.com/yff-miny-dsq";
-
-const DRIVE_FOLDER_URL =
-  "https://drive.google.com/drive/folders/1IdjDPaAKcTYjRxCOGszmwVnL2HbvRNYm";
-
-const DRIVE_FILES = [
-  "Nord_Session_Notes_Detailed_25_Nov_2026.pdf",
-  "Nord_Trial_Slides_25_Nov_2026.pptx",
-  "Nord_Trial_Run_Sheet_25_Nov_2026.pdf",
-  "Nord_Session_2_Notes_01_Dec_2026.pdf",
-  "Nord_Session_2_Presentation_01_Dec_2026.pdf",
-];
 
 const SESSIONS = [
   {
@@ -320,85 +303,14 @@ const RESOURCES = [
   },
 ];
 
-export default function NordPage() {
-  return (
-    <main className="relative min-h-screen bg-slate-50 dark:bg-[#070A11] bg-grid-pattern selection:bg-cyan-500/20 selection:text-cyan-900 dark:selection:text-cyan-300 transition-colors duration-200">
-      {/* Top ambient glow */}
-      <div className="absolute top-0 inset-x-0 h-96 bg-gradient-to-b from-sky-200/30 dark:from-cyan-950/20 via-transparent to-transparent pointer-events-none -z-10" />
-
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-20 space-y-6">
-        {/* Back link */}
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-1.5 text-xs font-mono text-slate-500 hover:text-sky-600 dark:text-slate-400 dark:hover:text-cyan-400 transition-colors"
-          >
-            <ArrowLeft className="w-3.5 h-3.5" />
-            <span>cd /portfolio (Home)</span>
-          </Link>
-        </div>
-
-        {/* Header */}
-        <header className="space-y-2">
-          <h1 className="text-2xl sm:text-3xl font-bold font-mono text-slate-900 dark:text-white">
-            Nord — AI Tutoring Hub
-          </h1>
-          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400">
-            Your private hub for AI tutoring with Hanzla Ahmad — everything
-            for your sessions in one place.
-          </p>
-        </header>
-
-        {/* Dashboard — sessions and prompts */}
-        <Dashboard />
-
-        {/* Trial session */}
-        <section className="p-4 sm:p-6 rounded-2xl bg-white/90 dark:bg-[#0B101D] border border-slate-200/90 dark:border-slate-800/80 shadow-sm space-y-4">
-          <div className="flex items-center gap-2">
-            <Video className="w-5 h-5 text-sky-600 dark:text-cyan-400" />
-            <h2 className="text-base sm:text-lg font-bold font-mono text-slate-900 dark:text-white">
-              Trial session — 25 November 2026
-            </h2>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-600 dark:text-slate-400">
-            <span className="inline-flex items-center gap-1.5">
-              <CalendarClock className="w-4 h-4 text-slate-400 dark:text-slate-500" />
-              Wednesday 25 November 2026
-            </span>
-            <span>5:00 – 9:00 PM PKT / 8:00 PM – 12:00 midnight SGT</span>
-            <span>4 hours</span>
-            <span>Google Meet</span>
-          </div>
-
-          <p className="text-sm text-slate-600 dark:text-slate-400">
-            This was a 4-hour discussion session. We talked through the ideas
-            in detail: what AI is, how a chatbot differs from an agent,
-            Hanzla&apos;s build method, how to write good prompts, and the
-            idea of an admin task tool you could build one day. No app was
-            created, started, or built — the session was discussion only, and
-            everything we covered is written up in the session notes below.
-          </p>
-
-          <div>
-            <a
-              href={MEET_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-mono font-bold rounded-xl bg-sky-600 hover:bg-sky-500 dark:bg-cyan-600 dark:hover:bg-cyan-500 text-white shadow-sm transition-colors"
-            >
-              <Video className="w-4 h-4" />
-              Join the meeting
-            </a>
-          </div>
-        </section>
-
+const session1Content = (
+  <>
         {/* Session plan */}
         <section className="p-4 sm:p-6 rounded-2xl bg-white/90 dark:bg-[#0B101D] border border-slate-200/90 dark:border-slate-800/80 shadow-sm space-y-4">
           <div className="flex items-center gap-2">
             <ListChecks className="w-5 h-5 text-sky-600 dark:text-cyan-400" />
             <h2 className="text-base sm:text-lg font-bold font-mono text-slate-900 dark:text-white">
-              Session plan — 5 sessions of 45 minutes
+              Session plan — 5 sessions
             </h2>
           </div>
 
@@ -420,6 +332,7 @@ export default function NordPage() {
             ))}
           </ol>
         </section>
+
 
         {/* Session notes */}
         <section className="p-4 sm:p-6 rounded-2xl bg-white/90 dark:bg-[#0B101D] border border-slate-200/90 dark:border-slate-800/80 shadow-sm space-y-5">
@@ -552,7 +465,7 @@ export default function NordPage() {
 
           <div>
             <h3 className="text-sm font-bold font-mono text-slate-900 dark:text-white">
-              What the four hours covered
+              What we covered
             </h3>
             <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-slate-600 dark:text-slate-400">
               <li>
@@ -796,15 +709,6 @@ export default function NordPage() {
             </p>
           </div>
 
-          <div>
-            <h3 className="text-sm font-bold font-mono text-slate-900 dark:text-white">
-              Your questions
-            </h3>
-            <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-              Every question you ask, we write it down here with its answer.
-              Update this list right after the session.
-            </p>
-          </div>
 
           <div>
             <h3 className="text-sm font-bold font-mono text-slate-900 dark:text-white">
@@ -832,57 +736,17 @@ export default function NordPage() {
               Next session
             </h3>
             <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-              The next session is on Tuesday 1 December — proposed 7:30–9:00
-              PM SGT (4:30–6:00 PM PKT). We will cover AI Agents and start
-              building your admin task tool: set up the project, decide the
-              tech stack and business rules together, create the five
-              documents one by one, and build it in phases. The two universal
-              prompts for this are at the top of this page — copy them and
-              paste them into ChatGPT when we start. From 7 December, regular
-              sessions are planned in Monday and Tuesday slots. If you would
-              like extra time beyond the booked sessions, extra hours are
-              booked the same way, through Freelancer, at $6 per hour.
+              The next session is on Tuesday 1 December 2026. We will cover
+              AI Agents and start building your admin task tool. See the
+              Session 2 tab at the top of this page for the plan. From 7
+              December, regular sessions are planned in Monday and Tuesday
+              slots. If you would like extra time beyond the booked sessions,
+              extra hours are booked the same way, through Freelancer, at $6
+              per hour.
             </p>
           </div>
         </section>
 
-        {/* Session files — Nord folder */}
-        <section className="p-4 sm:p-6 rounded-2xl bg-white/90 dark:bg-[#0B101D] border border-slate-200/90 dark:border-slate-800/80 shadow-sm space-y-4">
-          <div className="flex items-center gap-2">
-            <Folder className="w-5 h-5 text-sky-600 dark:text-cyan-400" />
-            <h2 className="text-base sm:text-lg font-bold font-mono text-slate-900 dark:text-white">
-              Session files — Nord folder
-            </h2>
-          </div>
-          <p className="text-sm text-slate-600 dark:text-slate-400">
-            Everything from the trial session, in one shared Google Drive
-            folder. The folder is shared with you as viewer — you can open
-            and download the files.
-          </p>
-
-          <div>
-            <a
-              href={DRIVE_FOLDER_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-mono font-bold rounded-xl bg-sky-600 hover:bg-sky-500 dark:bg-cyan-600 dark:hover:bg-cyan-500 text-white shadow-sm transition-colors"
-            >
-              <Folder className="w-4 h-4" />
-              Open the Nord folder in Google Drive
-            </a>
-          </div>
-
-          <ul className="space-y-2">
-            {DRIVE_FILES.map((f) => (
-              <li key={f} className="flex items-start gap-2.5 text-sm">
-                <FileText className="mt-0.5 h-4 w-4 shrink-0 text-slate-400 dark:text-slate-500" />
-                <span className="font-mono text-[13px] text-slate-900 dark:text-white">
-                  {f}
-                </span>
-              </li>
-            ))}
-          </ul>
-        </section>
 
         {/* Setup checklist */}
         <section className="p-4 sm:p-6 rounded-2xl bg-white/90 dark:bg-[#0B101D] border border-slate-200/90 dark:border-slate-800/80 shadow-sm space-y-4">
@@ -919,6 +783,55 @@ export default function NordPage() {
               </li>
             ))}
           </ul>
+        </section>
+
+  </>
+);
+
+export default function NordPage() {
+  return (
+    <main className="relative min-h-screen bg-slate-50 dark:bg-[#070A11] bg-grid-pattern selection:bg-cyan-500/20 selection:text-cyan-900 dark:selection:text-cyan-300 transition-colors duration-200">
+      {/* Top ambient glow */}
+      <div className="absolute top-0 inset-x-0 h-96 bg-gradient-to-b from-sky-200/30 dark:from-cyan-950/20 via-transparent to-transparent pointer-events-none -z-10" />
+
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-20 space-y-6">
+        {/* Back link */}
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <Link
+            href="/"
+            className="inline-flex items-center gap-1.5 text-xs font-mono text-slate-500 hover:text-sky-600 dark:text-slate-400 dark:hover:text-cyan-400 transition-colors"
+          >
+            <ArrowLeft className="w-3.5 h-3.5" />
+            <span>cd /portfolio (Home)</span>
+          </Link>
+        </div>
+
+        {/* Header */}
+        <header className="space-y-2">
+          <h1 className="text-2xl sm:text-3xl font-bold font-mono text-slate-900 dark:text-white">
+            Nord — AI Tutoring Hub
+          </h1>
+          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400">
+            Your private hub for AI tutoring with Hanzla Ahmad — everything
+            for your sessions in one place.
+          </p>
+        </header>
+
+        {/* Dashboard — sessions */}
+        <Dashboard session1Content={session1Content} />
+
+        {/* Your questions — universal */}
+        <section className="p-4 sm:p-6 rounded-2xl bg-white/90 dark:bg-[#0B101D] border border-slate-200/90 dark:border-slate-800/80 shadow-sm space-y-2">
+          <div className="flex items-center gap-2">
+            <BookOpen className="w-5 h-5 text-sky-600 dark:text-cyan-400" />
+            <h2 className="text-base sm:text-lg font-bold font-mono text-slate-900 dark:text-white">
+              Your questions
+            </h2>
+          </div>
+          <p className="text-sm text-slate-600 dark:text-slate-400">
+            Every question you ask, we write it down here with its answer.
+            Update this list right after the session.
+          </p>
         </section>
 
         {/* Learning resources */}
