@@ -167,7 +167,7 @@ export default function Dashboard({
                 : "bg-white dark:bg-[#0B101D] text-slate-700 dark:text-slate-300 border-slate-300 dark:border-slate-700 hover:border-sky-500 dark:hover:border-cyan-500"
             }`}
           >
-            Session 2 · AI Agents — 1 Dec
+            Session 2 · AI Agents — 6 Dec
           </button>
         </div>
 
@@ -222,7 +222,7 @@ export default function Dashboard({
           <div className="space-y-4">
             <div className="space-y-3">
               <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-600 dark:text-slate-400">
-                <span>Tuesday 1 December 2026</span>
+                <span>Sunday 6 December 2026</span>
                 <span>Google Meet</span>
               </div>
               <p className="text-sm text-slate-600 dark:text-slate-400">

@@ -736,7 +736,7 @@ const session1Content = (
               Next session
             </h3>
             <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-              The next session is on Tuesday 1 December 2026. We will cover
+              The next session is on Sunday 6 December 2026. We will cover
               AI Agents and start building your admin task tool. See the
               Session 2 tab at the top of this page for the plan. From 7
               December, regular sessions are planned in Monday and Tuesday
