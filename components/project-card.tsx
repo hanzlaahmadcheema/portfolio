@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { ExternalLink, ChevronDown, Cpu, Layers, ShieldCheck } from "lucide-react";
+import { ExternalLink, ChevronDown, Cpu, ShieldCheck } from "lucide-react";
 import { Github } from "@/components/icons";
 import { Project } from "@/data/resume";
 
@@ -57,12 +57,14 @@ export function ProjectCard({ project }: ProjectCardProps) {
         {project.architecture && (
           <div className="pt-2 border-t border-slate-200 dark:border-slate-800/60">
             <button
+              type="button"
               onClick={() => setShowArch(!showArch)}
+              aria-expanded={showArch}
               className="flex items-center justify-between w-full text-left py-1 text-xs font-mono text-slate-600 hover:text-sky-600 dark:text-slate-400 dark:hover:text-cyan-300 transition-colors"
             >
               <div className="flex items-center gap-1.5">
                 <Cpu className="w-3.5 h-3.5 text-sky-600 dark:text-cyan-400" />
-                <span>Architecture & Design Decisions</span>
+                <span>Architecture &amp; Design Decisions</span>
               </div>
               <ChevronDown
                 className={`w-3.5 h-3.5 text-slate-400 dark:text-slate-500 transition-transform duration-200 ${
@@ -71,36 +73,38 @@ export function ProjectCard({ project }: ProjectCardProps) {
               />
             </button>
 
-            {showArch && (
-              <div className="mt-2.5 p-3 rounded-lg bg-slate-50 dark:bg-[#070A12] border border-slate-200 dark:border-slate-800/80 space-y-2.5 text-xs font-mono text-slate-700 dark:text-slate-300 animate-in fade-in duration-150">
-                <div>
-                  <span className="text-sky-700 dark:text-cyan-400 font-bold block text-[11px] uppercase tracking-wider">
-                    Core Architecture:
-                  </span>
-                  <p className="mt-0.5 text-slate-600 dark:text-slate-300 font-sans text-xs">
-                    {project.architecture.summary}
-                  </p>
-                </div>
-
-                <div>
-                  <span className="text-amber-700 dark:text-amber-400 font-bold block text-[11px] uppercase tracking-wider">
-                    Engineering Tradeoffs:
-                  </span>
-                  <p className="mt-0.5 text-slate-600 dark:text-slate-400 font-sans text-xs">
-                    {project.architecture.tradeoffs}
-                  </p>
-                </div>
-
-                <div>
-                  <span className="text-indigo-700 dark:text-indigo-400 font-bold block text-[11px] uppercase tracking-wider">
-                    Stack Justification:
-                  </span>
-                  <p className="mt-0.5 text-slate-600 dark:text-slate-400 font-sans text-xs">
-                    {project.architecture.stackChoice}
-                  </p>
-                </div>
+            <div
+              className={`mt-2.5 p-3 rounded-lg bg-slate-50 dark:bg-[#070A12] border border-slate-200 dark:border-slate-800/80 space-y-2.5 text-xs font-mono text-slate-700 dark:text-slate-300 animate-in fade-in duration-150 ${
+                showArch ? "block" : "hidden"
+              }`}
+            >
+              <div>
+                <span className="text-sky-700 dark:text-cyan-400 font-bold block text-[11px] uppercase tracking-wider">
+                  Core Architecture:
+                </span>
+                <p className="mt-0.5 text-slate-600 dark:text-slate-300 font-sans text-xs">
+                  {project.architecture.summary}
+                </p>
               </div>
-            )}
+
+              <div>
+                <span className="text-amber-700 dark:text-amber-400 font-bold block text-[11px] uppercase tracking-wider">
+                  Engineering Tradeoffs:
+                </span>
+                <p className="mt-0.5 text-slate-600 dark:text-slate-400 font-sans text-xs">
+                  {project.architecture.tradeoffs}
+                </p>
+              </div>
+
+              <div>
+                <span className="text-indigo-700 dark:text-indigo-400 font-bold block text-[11px] uppercase tracking-wider">
+                  Stack Justification:
+                </span>
+                <p className="mt-0.5 text-slate-600 dark:text-slate-400 font-sans text-xs">
+                  {project.architecture.stackChoice}
+                </p>
+              </div>
+            </div>
           </div>
         )}
       </div>

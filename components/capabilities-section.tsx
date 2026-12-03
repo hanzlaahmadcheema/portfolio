@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import { DATA } from "@/data/resume";
 import { Check, Code, Terminal, Cloud, Database, Bot, ShoppingCart } from "lucide-react";
@@ -49,7 +47,7 @@ export function CapabilitiesSection() {
             <div>
               <div className="flex items-center justify-between">
                 <span className="font-mono text-xs font-bold text-slate-400 dark:text-slate-500">
-                  {cap.index} //
+                  {cap.index} {"//"}
                 </span>
                 <div className="p-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
                   {getDomainIcon(cap.index)}

@@ -1,6 +1,5 @@
-"use client";
-
-import React, { useState } from "react";
+import type { Metadata } from "next";
+import React from "react";
 import { HeroSection } from "@/components/hero-section";
 import { CapabilitiesSection } from "@/components/capabilities-section";
 import { ProjectsSection } from "@/components/projects-section";
@@ -8,46 +7,59 @@ import { HiringSection } from "@/components/hiring-section";
 import { ExperienceSection } from "@/components/experience-section";
 import { ContactSection } from "@/components/contact-section";
 import { FloatingDock } from "@/components/floating-dock";
-import { TerminalModal } from "@/components/terminal-modal";
 import { Footer } from "@/components/footer";
+import { TerminalProvider } from "@/components/terminal-context";
+import { JsonLd } from "@/components/json-ld";
+import { buildPageMetadata, getHomeJsonLd } from "@/lib/seo";
+
+export const metadata: Metadata = {
+  ...buildPageMetadata({
+    title: "Hanzla Ahmad — Freelance Full-Stack, Next.js & AI Engineer",
+    description:
+      "Hire Hanzla Ahmad for freelance Next.js & TypeScript web platforms, AI agent pipelines, Linux daemons, and custom POS/e-commerce systems. Remote worldwide.",
+    canonical: "/",
+    ogTitle: "Hanzla Ahmad — Freelance Full-Stack, Next.js & AI Engineer",
+  }),
+  title: {
+    absolute: "Hanzla Ahmad — Freelance Full-Stack, Next.js & AI Engineer",
+  },
+};
 
 export default function Home() {
-  const [terminalOpen, setTerminalOpen] = useState(false);
-
   return (
-    <main className="relative min-h-screen bg-slate-50 dark:bg-[#070A11] bg-grid-pattern selection:bg-cyan-500/20 selection:text-cyan-900 dark:selection:text-cyan-300 transition-colors duration-200">
-      {/* Top ambient glow */}
-      <div className="absolute top-0 inset-x-0 h-96 bg-gradient-to-b from-sky-200/30 dark:from-cyan-950/20 via-transparent to-transparent pointer-events-none -z-10" />
+    <TerminalProvider>
+      <JsonLd data={getHomeJsonLd()} />
+      <main className="relative min-h-screen bg-slate-50 dark:bg-[#070A11] bg-grid-pattern selection:bg-cyan-500/20 selection:text-cyan-900 dark:selection:text-cyan-300 transition-colors duration-200">
+        {/* Top ambient glow */}
+        <div className="absolute top-0 inset-x-0 h-96 bg-gradient-to-b from-sky-200/30 dark:from-cyan-950/20 via-transparent to-transparent pointer-events-none -z-10" />
 
-      {/* Main Container */}
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4 pb-28 sm:pb-32">
-        {/* Hero & Telemetry */}
-        <HeroSection onOpenTerminal={() => setTerminalOpen(true)} />
+        {/* Main Container */}
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4 pb-28 sm:pb-32">
+          {/* Hero & Telemetry */}
+          <HeroSection />
 
-        {/* Capabilities (6 Architectural Domains) */}
-        <CapabilitiesSection />
+          {/* Capabilities (6 Architectural Domains) */}
+          <CapabilitiesSection />
 
-        {/* Production Proof of Work (Flagship Systems & Portals) */}
-        <ProjectsSection />
+          {/* Production Proof of Work (Flagship Systems & Portals) */}
+          <ProjectsSection />
 
-        {/* Hiring & Engagement Guide (For HR & Project Clients) */}
-        <HiringSection />
+          {/* Hiring & Engagement Guide (For HR & Project Clients) */}
+          <HiringSection />
 
-        {/* Experience Timeline */}
-        <ExperienceSection />
+          {/* Experience Timeline */}
+          <ExperienceSection />
 
-        {/* Contact & Connect */}
-        <ContactSection />
+          {/* Contact & Connect */}
+          <ContactSection />
 
-        {/* Footer */}
-        <Footer />
-      </div>
+          {/* Footer */}
+          <Footer />
+        </div>
 
-      {/* Signature Floating Dock */}
-      <FloatingDock onOpenTerminal={() => setTerminalOpen(true)} />
-
-      {/* Interactive System Terminal Modal */}
-      <TerminalModal isOpen={terminalOpen} onClose={() => setTerminalOpen(false)} />
-    </main>
+        {/* Signature Floating Dock */}
+        <FloatingDock />
+      </main>
+    </TerminalProvider>
   );
 }

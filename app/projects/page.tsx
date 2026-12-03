@@ -89,7 +89,7 @@ export default function ProjectsArchivePage() {
                 ARCHIVE // {ARCHIVE_PROJECTS.length} PUBLIC REPOSITORIES
               </span>
               <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-mono mt-1">
-                Engineering Directory
+                Freelance Projects &amp; Open Source Archive
               </h1>
               <p className="text-sm text-slate-600 dark:text-slate-400 mt-1 max-w-2xl font-sans">
                 Complete catalog of public software repositories, headless daemons, automation utilities, and open-source packages built by Hanzla Ahmad.
@@ -180,15 +180,17 @@ export default function ProjectsArchivePage() {
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                 <div className="flex items-center gap-2.5">
                   <span className={`w-2 h-2 rounded-full shrink-0 ${getLanguageColor(project.language)}`} />
-                  <a
-                    href={project.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-mono text-sm sm:text-base font-bold text-slate-900 dark:text-white hover:text-sky-600 dark:hover:text-cyan-400 transition-colors flex items-center gap-1.5 group"
-                  >
-                    <span>{project.name}</span>
-                    <ExternalLink className="w-3 h-3 text-slate-400 group-hover:text-sky-600 dark:group-hover:text-cyan-400" />
-                  </a>
+                  <h2 className="font-mono text-sm sm:text-base font-bold text-slate-900 dark:text-white">
+                    <a
+                      href={project.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:text-sky-600 dark:hover:text-cyan-400 transition-colors inline-flex items-center gap-1.5 group"
+                    >
+                      <span>{project.name}</span>
+                      <ExternalLink className="w-3 h-3 text-slate-400 group-hover:text-sky-600 dark:group-hover:text-cyan-400" />
+                    </a>
+                  </h2>
                 </div>
 
                 <div className="flex items-center gap-2 self-start sm:self-center text-xs font-mono text-slate-600 dark:text-slate-400">
@@ -199,19 +201,25 @@ export default function ProjectsArchivePage() {
               </div>
 
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-sans leading-relaxed">
-                {project.description}
+                {project.description ||
+                  `Public ${
+                    project.language && project.language !== "N/A"
+                      ? project.language
+                      : "web"
+                  } repository and engineering preview by Hanzla Ahmad.`}
               </p>
 
               {project.topics.length > 0 && (
                 <div className="flex flex-wrap gap-1 pt-1">
                   {project.topics.map((topic) => (
-                    <span
+                    <button
+                      type="button"
                       key={topic}
                       onClick={() => setSearch(topic)}
                       className="cursor-pointer px-1.5 py-0.5 text-[10px] font-mono rounded bg-slate-100 hover:bg-slate-200 border border-slate-200 dark:bg-slate-900/80 dark:hover:bg-slate-800 dark:border-slate-800/90 text-slate-600 dark:text-slate-400 hover:text-sky-700 dark:hover:text-cyan-300 transition-colors"
                     >
                       #{topic}
-                    </span>
+                    </button>
                   ))}
                 </div>
               )}

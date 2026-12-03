@@ -9,12 +9,11 @@ import {
   Clock,
   ArrowRight,
   Mail,
-  CheckCircle2,
-  Sparkles,
   FileText,
 } from "lucide-react";
 import { Github, Linkedin } from "@/components/icons";
 import { DATA } from "@/data/resume";
+import { useOptionalTerminal } from "@/components/terminal-context";
 
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (
@@ -29,6 +28,8 @@ interface HeroSectionProps {
 }
 
 export function HeroSection({ onOpenTerminal }: HeroSectionProps) {
+  const terminal = useOptionalTerminal();
+  const handleOpenTerminal = onOpenTerminal ?? terminal?.openTerminal;
   const [time, setTime] = useState("");
 
   useEffect(() => {
@@ -64,17 +65,17 @@ export function HeroSection({ onOpenTerminal }: HeroSectionProps) {
             <span className="sm:hidden">Open to Roles & Projects</span>
           </div>
 
-          {/* Name & Alias */}
+          {/* Name, Alias & Role */}
           <div>
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white font-mono">
               {DATA.name}{" "}
               <span className="text-base sm:text-lg font-normal text-slate-500 tracking-normal">
                 ({DATA.alias})
+              </span>{" "}
+              <span className="block mt-1.5 text-base sm:text-xl text-sky-600 dark:text-cyan-400 font-mono font-medium tracking-normal">
+                Freelance Full-Stack, Next.js &amp; Systems Engineer
               </span>
             </h1>
-            <p className="mt-1.5 text-base sm:text-xl text-sky-600 dark:text-cyan-400 font-mono font-medium">
-              {DATA.headline}
-            </p>
           </div>
 
           {/* Live Telemetry Info */}
@@ -98,9 +99,10 @@ export function HeroSection({ onOpenTerminal }: HeroSectionProps) {
           <div className="relative w-36 h-36 sm:w-44 sm:h-44 md:w-52 md:h-52 rounded-2xl overflow-hidden border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-xl dark:shadow-2xl">
             <Image
               src={DATA.avatarUrl}
-              alt={DATA.name}
+              alt={`${DATA.name} — Freelance Full-Stack & Systems Engineer`}
               fill
-              priority
+              preload
+              sizes="(max-width: 640px) 144px, (max-width: 768px) 176px, 208px"
               className="object-cover transition-transform duration-300 group-hover:scale-105"
             />
           </div>
@@ -124,7 +126,7 @@ export function HeroSection({ onOpenTerminal }: HeroSectionProps) {
         </div>
         <div className="space-y-0.5">
           <span className="text-[10px] text-slate-500 uppercase tracking-wider block">Track Record</span>
-          <span className="text-slate-800 dark:text-slate-200 font-bold">10 Systems • 30+ Repos</span>
+          <span className="text-slate-800 dark:text-slate-200 font-bold">10 Systems • 50+ Repos</span>
         </div>
         <div className="space-y-0.5">
           <span className="text-[10px] text-slate-500 uppercase tracking-wider block">Core Disciplines</span>
@@ -177,9 +179,10 @@ export function HeroSection({ onOpenTerminal }: HeroSectionProps) {
         </Link>
 
         {/* Terminal Modal Trigger */}
-        {onOpenTerminal && (
+        {handleOpenTerminal && (
           <button
-            onClick={onOpenTerminal}
+            type="button"
+            onClick={handleOpenTerminal}
             className="flex items-center justify-center gap-2 px-3.5 sm:px-4 py-2 sm:py-2.5 text-xs font-mono font-medium rounded-lg bg-white hover:bg-slate-100 dark:bg-slate-900 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-300 hover:border-slate-400 dark:border-slate-700 dark:hover:border-cyan-500/50 shadow-sm transition-all group shrink-0"
           >
             <Terminal className="w-3.5 h-3.5 text-sky-600 dark:text-cyan-400 group-hover:rotate-6 transition-transform" />

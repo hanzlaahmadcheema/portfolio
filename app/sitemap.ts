@@ -1,26 +1,21 @@
 import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/seo";
+
+const LAST_CONTENT_UPDATE = "2026-12-03";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://hanzlaahmad.com";
-
   return [
     {
-      url: siteUrl,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 1.0,
+      url: SITE_URL,
+      lastModified: LAST_CONTENT_UPDATE,
     },
     {
-      url: `${siteUrl}/projects`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.8,
+      url: `${SITE_URL}/projects`,
+      lastModified: LAST_CONTENT_UPDATE,
     },
     {
-      url: `${siteUrl}/resume`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.9,
+      url: `${SITE_URL}/resume`,
+      lastModified: LAST_CONTENT_UPDATE,
     },
   ];
 }

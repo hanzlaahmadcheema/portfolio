@@ -1,9 +1,7 @@
-"use client";
-
 import React from "react";
 import Link from "next/link";
 import { DATA } from "@/data/resume";
-import { FileText, Download, Archive, Mail } from "lucide-react";
+import { FileText, Download, Archive } from "lucide-react";
 
 export function Footer() {
   return (
@@ -37,12 +35,12 @@ export function Footer() {
           className="text-slate-600 dark:text-slate-400 hover:text-sky-600 dark:hover:text-cyan-400 flex items-center gap-1"
         >
           <Archive className="w-3.5 h-3.5" />
-          <span>30+ Repos Archive</span>
+          <span>50+ Repos Archive</span>
         </Link>
       </div>
 
       <p className="text-slate-600 dark:text-slate-400">
-        © 2026 {DATA.name} ({DATA.alias}). Engineered with Next.js 15, React 19, TypeScript &amp; Tailwind CSS.
+        © 2026 {DATA.name} ({DATA.alias}). Engineered with Next.js 16, React 19, TypeScript &amp; Tailwind CSS.
       </p>
       <p className="text-[11px] text-slate-400 dark:text-slate-600">
         Deterministic Control Planes • Distributed Ledgers • Generative AI Pipelines

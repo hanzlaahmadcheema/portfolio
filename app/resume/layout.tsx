@@ -1,37 +1,25 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { buildPageMetadata, getResumeJsonLd } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Resume | Hanzla Ahmad — Full-Stack & Systems Software Engineer",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Resume — Full-Stack, Next.js & AI Engineer",
   description:
-    "Official ATS-friendly resume of Hanzla Ahmad. Full-Stack & Systems Software Engineer with 4+ years of production experience in Next.js, React, TypeScript, Python, Linux daemons, and PostgreSQL.",
-  openGraph: {
-    title: "Resume | Hanzla Ahmad — Full-Stack & Systems Software Engineer",
-    description:
-      "Official ATS-compliant resume of Hanzla Ahmad. View online or download PDF and Word versions.",
-    url: "/resume",
-    type: "profile",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Hanzla Ahmad Official Resume",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Resume | Hanzla Ahmad — Full-Stack & Systems Software Engineer",
-    description:
-      "Official ATS-compliant resume of Hanzla Ahmad. View online or download PDF and Word versions.",
-    images: ["/og-image.png"],
-  },
-};
+    "ATS-compliant resume and technical track record of freelance Full-Stack & Systems Engineer Hanzla Ahmad (Next.js, TypeScript, Python, PostgreSQL, Linux).",
+  canonical: "/resume",
+  ogType: "profile",
+  ogImageAlt: "Hanzla Ahmad Official Resume",
+});
 
 export default function ResumeLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  return <>{children}</>;
+  return (
+    <>
+      <JsonLd data={getResumeJsonLd()} />
+      {children}
+    </>
+  );
 }

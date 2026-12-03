@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import { DATA } from "@/data/resume";
 import { Briefcase, Building2, MapPin } from "lucide-react";

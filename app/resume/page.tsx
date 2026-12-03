@@ -15,12 +15,11 @@ import {
   Mail,
   MapPin,
   Phone,
-  Globe,
   CheckCircle2,
-  Sparkles,
 } from "lucide-react";
-import { Github, Linkedin } from "@/components/icons";
 import { DATA } from "@/data/resume";
+import { Footer } from "@/components/footer";
+import { FloatingDock } from "@/components/floating-dock";
 
 const RAW_RESUME_TEXT = `# HANZLA AHMAD
 Full-Stack & Systems Software Engineer
@@ -183,7 +182,7 @@ export default function ResumePage() {
                 <span>Hanzla Ahmad — Official ATS Resume</span>
               </h1>
               <p className="text-xs text-slate-500 dark:text-slate-400 font-mono mt-0.5">
-                Full-Stack & Systems Software Engineer • Updated October 2026
+                Full-Stack &amp; Systems Software Engineer • Updated November 2026
               </p>
             </div>
 
@@ -287,9 +286,9 @@ export default function ResumePage() {
           <article className="p-6 sm:p-10 rounded-2xl bg-white dark:bg-[#0B101D] border border-slate-200/90 dark:border-slate-800/80 shadow-md font-sans text-slate-800 dark:text-slate-200 space-y-7 print:border-none print:shadow-none print:p-0 print:bg-white print:text-black">
             {/* Header / Contact Info */}
             <section className="text-center pb-5 border-b border-slate-200 dark:border-slate-800 print:border-black print:pb-3">
-              <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight font-mono text-slate-900 dark:text-white print:text-black uppercase">
+              <p className="text-2xl sm:text-3xl font-extrabold tracking-tight font-mono text-slate-900 dark:text-white print:text-black uppercase">
                 {DATA.name}
-              </h1>
+              </p>
               <p className="mt-1 text-sm sm:text-base font-bold font-mono text-sky-600 dark:text-cyan-400 print:text-black">
                 {DATA.headline}
               </p>
@@ -703,6 +702,14 @@ export default function ResumePage() {
             </div>
           </div>
         )}
+
+        <div className="print:hidden">
+          <Footer />
+        </div>
+      </div>
+
+      <div className="print:hidden">
+        <FloatingDock />
       </div>
     </main>
   );

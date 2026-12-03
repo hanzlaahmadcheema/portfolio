@@ -7,10 +7,7 @@ import {
   Copy,
   Check,
   ArrowUpRight,
-  Phone,
   MessageSquare,
-  Clock,
-  ExternalLink,
 } from "lucide-react";
 import { Github, Linkedin } from "@/components/icons";
 import { ContactForm } from "@/components/contact-form";
@@ -46,7 +43,7 @@ export function ContactSection() {
           05 // INITIATE HIRING & PROJECT CONTACT
         </span>
         <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white font-mono">
-          Ready to Build or Hire? Let's Talk
+          Ready to Build or Hire? Let&apos;s Talk
         </h2>
         <p className="text-sm text-slate-600 dark:text-slate-400 font-sans leading-relaxed">
           Open for full-time engineering appointments, high-impact consulting contracts, and turnkey software platform builds. Direct reachability guaranteed.
@@ -81,9 +78,11 @@ export function ContactSection() {
                 {DATA.contact.tel}
               </span>
               <button
+                type="button"
                 onClick={copyPhone}
                 className="p-1.5 rounded-md hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-500 dark:text-slate-400 transition-colors"
                 title="Copy phone number"
+                aria-label="Copy phone number"
               >
                 {copiedPhone ? <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
               </button>

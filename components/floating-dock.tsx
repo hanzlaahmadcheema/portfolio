@@ -18,6 +18,7 @@ import {
 import { Github, Linkedin } from "@/components/icons";
 import { useTheme } from "./theme-provider";
 import { DATA } from "@/data/resume";
+import { useOptionalTerminal } from "@/components/terminal-context";
 
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (
@@ -32,6 +33,8 @@ interface FloatingDockProps {
 }
 
 export function FloatingDock({ onOpenTerminal }: FloatingDockProps) {
+  const terminal = useOptionalTerminal();
+  const handleOpenTerminal = onOpenTerminal ?? terminal?.openTerminal;
   const [showScrollTop, setShowScrollTop] = useState(false);
   const [mounted, setMounted] = useState(false);
   const { resolvedTheme, toggleTheme } = useTheme();
@@ -152,9 +155,10 @@ export function FloatingDock({ onOpenTerminal }: FloatingDockProps) {
         </a>
 
         {/* 7. Terminal modal trigger */}
-        {onOpenTerminal && (
+        {handleOpenTerminal && (
           <button
-            onClick={onOpenTerminal}
+            type="button"
+            onClick={handleOpenTerminal}
             title="Inspect System Terminal (zsh 5.9)"
             aria-label="Inspect System Terminal (zsh 5.9)"
             className="group relative p-2 sm:p-2.5 rounded-full text-slate-600 hover:text-emerald-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:text-emerald-400 dark:hover:bg-slate-800/60 transition-colors shrink-0"
