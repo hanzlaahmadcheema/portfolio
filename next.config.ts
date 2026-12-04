@@ -29,6 +29,10 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        source: "/",
+        headers: [{ key: "Vary", value: "Accept" }],
+      },
+      {
         source: "/nord",
         headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
       },
