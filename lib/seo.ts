@@ -102,6 +102,47 @@ export function buildPageMetadata({
   };
 }
 
+function buildPersonNode() {
+  return {
+    "@type": "Person",
+    "@id": PERSON_ID,
+    name: DATA.name,
+    alternateName: [DATA.alias, "hanzlaahmadcheema"],
+    jobTitle: "Freelance Full-Stack, Next.js & Systems Engineer",
+    description:
+      "Freelance Full-Stack and Systems Software Engineer building Next.js web platforms, AI agent pipelines, Linux daemons, and custom retail/POS systems.",
+    url: SITE_URL,
+    image: `${SITE_URL}/avatar.jpg`,
+    email: `mailto:${DATA.contact.email}`,
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Lahore",
+      addressCountry: "PK",
+    },
+    sameAs: [
+      DATA.contact.social.GitHub.url,
+      DATA.contact.social.LinkedIn.url,
+    ],
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: "Riphah International University",
+    },
+    worksFor: {
+      "@type": "Organization",
+      name: "HA Entertainment",
+    },
+    hasCredential: DATA.certifications.map((cert) => ({
+      "@type": "EducationalOccupationalCredential",
+      name: cert.name,
+      recognizedBy: {
+        "@type": "Organization",
+        name: cert.issuer,
+      },
+    })),
+    knowsAbout: DATA.skills,
+  };
+}
+
 /**
  * Generates the linked Person, ProfessionalService, WebSite, and ProfilePage
  * JSON-LD graph tailored for freelance and contract software discovery.
@@ -110,44 +151,7 @@ export function getHomeJsonLd() {
   return {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Person",
-        "@id": PERSON_ID,
-        name: DATA.name,
-        alternateName: [DATA.alias, "hanzlaahmadcheema"],
-        jobTitle: "Freelance Full-Stack, Next.js & Systems Engineer",
-        description:
-          "Freelance Full-Stack and Systems Software Engineer building Next.js web platforms, AI agent pipelines, Linux daemons, and custom retail/POS systems.",
-        url: SITE_URL,
-        image: `${SITE_URL}/avatar.jpg`,
-        email: `mailto:${DATA.contact.email}`,
-        address: {
-          "@type": "PostalAddress",
-          addressLocality: "Lahore",
-          addressCountry: "PK",
-        },
-        sameAs: [
-          DATA.contact.social.GitHub.url,
-          DATA.contact.social.LinkedIn.url,
-        ],
-        alumniOf: {
-          "@type": "CollegeOrUniversity",
-          name: "Riphah International University",
-        },
-        worksFor: {
-          "@type": "Organization",
-          name: "HA Entertainment",
-        },
-        hasCredential: DATA.certifications.map((cert) => ({
-          "@type": "EducationalOccupationalCredential",
-          name: cert.name,
-          recognizedBy: {
-            "@type": "Organization",
-            name: cert.issuer,
-          },
-        })),
-        knowsAbout: DATA.skills,
-      },
+      buildPersonNode(),
       {
         "@type": "ProfessionalService",
         "@id": SERVICE_ID,
@@ -302,6 +306,7 @@ export function getResumeJsonLd() {
   return {
     "@context": "https://schema.org",
     "@graph": [
+      buildPersonNode(),
       {
         "@type": "ProfilePage",
         "@id": `${SITE_URL}/resume#profile`,

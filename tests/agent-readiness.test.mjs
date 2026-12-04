@@ -92,6 +92,16 @@ describe("Agent-readiness & AI SEO endpoints", () => {
     assert.match(body, /sitemap\.xml/);
   });
 
+  it("serves /resume with Person and ProfilePage JSON-LD", async () => {
+    const res = await fetch(`${BASE_URL}/resume`, {
+      headers: { Accept: "text/html" },
+    });
+    assert.equal(res.status, 200);
+    const html = await res.text();
+    assert.match(html, /"@type":"Person"/);
+    assert.match(html, /"@type":"ProfilePage"/);
+  });
+
   it("serves /about and /privacy trust anchor pages with >= 500 characters", async () => {
     for (const path of ["/about", "/privacy"]) {
       const res = await fetch(`${BASE_URL}${path}`, {
