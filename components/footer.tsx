@@ -37,6 +37,34 @@ export function Footer() {
           <Archive className="w-3.5 h-3.5" />
           <span>50+ Repos Archive</span>
         </Link>
+        <span className="text-slate-300 dark:text-slate-800">•</span>
+        <Link
+          href="/about"
+          className="text-slate-600 dark:text-slate-400 hover:text-sky-600 dark:hover:text-cyan-400"
+        >
+          <span>About</span>
+        </Link>
+        <span className="text-slate-300 dark:text-slate-800">•</span>
+        <Link
+          href="/privacy"
+          className="text-slate-600 dark:text-slate-400 hover:text-sky-600 dark:hover:text-cyan-400"
+        >
+          <span>Privacy</span>
+        </Link>
+        <span className="text-slate-300 dark:text-slate-800">•</span>
+        <a
+          href="/llms.txt"
+          className="text-slate-600 dark:text-slate-400 hover:text-sky-600 dark:hover:text-cyan-400 font-mono"
+        >
+          <span>llms.txt</span>
+        </a>
+        <span className="text-slate-300 dark:text-slate-800">•</span>
+        <a
+          href="/llms-full.txt"
+          className="text-slate-600 dark:text-slate-400 hover:text-sky-600 dark:hover:text-cyan-400 font-mono"
+        >
+          <span>llms-full.txt</span>
+        </a>
       </div>
 
       <p className="text-slate-600 dark:text-slate-400">

@@ -80,13 +80,13 @@ export function HiringSection() {
               <div className="flex items-start gap-2 text-slate-700 dark:text-slate-300">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
                 <span>
-                  <strong>Track Record:</strong> 4+ years commercial experience, 10 platforms, 30+ public repos.
+                  <strong>Track Record:</strong> 4+ years commercial experience, 10 platforms, 50+ public repos.
                 </span>
               </div>
               <div className="flex items-start gap-2 text-slate-700 dark:text-slate-300">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
                 <span>
-                  <strong>Core Stack:</strong> Next.js 15, React 19, TypeScript, Python, PostgreSQL, Linux daemons.
+                  <strong>Core Stack:</strong> Next.js 16, React 19, TypeScript, Python, PostgreSQL, Linux daemons.
                 </span>
               </div>
             </div>
@@ -163,7 +163,7 @@ export function HiringSection() {
               <div className="flex items-start gap-2 text-slate-700 dark:text-slate-300">
                 <CheckCircle2 className="w-4 h-4 text-cyan-600 dark:text-cyan-400 shrink-0 mt-0.5" />
                 <span>
-                  <strong>Production Web Platforms:</strong> Next.js 15 App Router, React 19, Server Actions, modern schemas.
+                  <strong>Production Web Platforms:</strong> Next.js 16 App Router, React 19, Server Actions, modern schemas.
                 </span>
               </div>
               <div className="flex items-start gap-2 text-slate-700 dark:text-slate-300">

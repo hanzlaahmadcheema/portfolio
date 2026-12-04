@@ -1,0 +1,59 @@
+import { NextResponse } from "next/server";
+import type { NextRequest } from "next/server";
+
+const KNOWN_PAGE_ROUTES = new Set([
+  "/",
+  "/projects",
+  "/resume",
+  "/about",
+  "/privacy",
+  "/nord",
+]);
+
+const MARKDOWN_LINK_HEADER =
+  '</llms.txt>; rel="alternate"; type="text/markdown", </llms-full.txt>; rel="alternate"; type="text/markdown", </resume.md>; rel="alternate"; type="text/markdown"';
+
+function prefersMarkdown(acceptHeader: string | null): boolean {
+  if (!acceptHeader) return false;
+  return acceptHeader.toLowerCase().includes("text/markdown");
+}
+
+function isKnownRoute(pathname: string): boolean {
+  if (KNOWN_PAGE_ROUTES.has(pathname)) return true;
+  if (pathname.startsWith("/nord/")) return true;
+  return false;
+}
+
+export function proxy(request: NextRequest) {
+  const { pathname } = request.nextUrl;
+  const accept = request.headers.get("accept");
+
+  if (prefersMarkdown(accept)) {
+    if (pathname === "/resume") {
+      return NextResponse.rewrite(new URL("/resume.md", request.url));
+    }
+    if (pathname === "/projects") {
+      return NextResponse.rewrite(new URL("/llms-full.txt", request.url));
+    }
+    if (isKnownRoute(pathname)) {
+      return NextResponse.rewrite(new URL("/api/markdown", request.url));
+    }
+    const requestHeaders = new Headers(request.headers);
+    requestHeaders.set("x-original-path", pathname);
+    return NextResponse.rewrite(
+      new URL("/api/markdown-not-found", request.url),
+      { request: { headers: requestHeaders } }
+    );
+  }
+
+  const response = NextResponse.next();
+  response.headers.append("Vary", "Accept");
+  response.headers.append("Link", MARKDOWN_LINK_HEADER);
+  return response;
+}
+
+export const config = {
+  matcher: [
+    "/((?!api|_next/static|_next/image|favicon.ico|sitemap\\.xml|robots\\.txt|llms\\.txt|llms-full\\.txt|resume\\.md|.*\\.(?:png|jpg|jpeg|gif|webp|svg|ico|pdf|woff2?|css|js|json|txt|xml)).*)",
+  ],
+};

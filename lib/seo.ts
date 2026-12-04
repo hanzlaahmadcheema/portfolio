@@ -37,6 +37,7 @@ interface PageMetadataOptions {
   title: string;
   description: string;
   canonical: string;
+  markdownAlternate?: string;
   ogTitle?: string;
   ogDescription?: string;
   ogType?: "website" | "profile";
@@ -51,6 +52,7 @@ export function buildPageMetadata({
   title,
   description,
   canonical,
+  markdownAlternate = "/llms.txt",
   ogTitle,
   ogDescription,
   ogType = "website",
@@ -64,6 +66,9 @@ export function buildPageMetadata({
     description,
     alternates: {
       canonical,
+      types: {
+        "text/markdown": markdownAlternate,
+      },
     },
     openGraph: {
       ...SHARED_OPEN_GRAPH,
@@ -150,6 +155,11 @@ export function getHomeJsonLd() {
         url: SITE_URL,
         image: `${SITE_URL}/og-image.png`,
         provider: { "@id": PERSON_ID },
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Lahore",
+          addressCountry: "PK",
+        },
         contactPoint: {
           "@type": "ContactPoint",
           contactType: "sales",
@@ -302,23 +312,46 @@ export function getResumeJsonLd() {
         isPartOf: { "@id": WEBSITE_ID },
         mainEntity: { "@id": PERSON_ID },
       },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "Home",
-            item: SITE_URL,
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: "Resume",
-            item: `${SITE_URL}/resume`,
-          },
-        ],
+        {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Home",
+              item: SITE_URL,
+            },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: "Resume",
+              item: `${SITE_URL}/resume`,
+            },
+          ],
+        },
+      ],
+    };
+  }
+
+export interface FaqEntry {
+  question: string;
+  answer: string;
+}
+
+/**
+ * Generates FAQPage JSON-LD structured data for extractable Q&A blocks.
+ */
+export function getFaqJsonLd(faqs: readonly FaqEntry[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
       },
-    ],
+    })),
   };
 }

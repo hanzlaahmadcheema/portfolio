@@ -10,7 +10,8 @@ import { FloatingDock } from "@/components/floating-dock";
 import { Footer } from "@/components/footer";
 import { TerminalProvider } from "@/components/terminal-context";
 import { JsonLd } from "@/components/json-ld";
-import { buildPageMetadata, getHomeJsonLd } from "@/lib/seo";
+import { buildPageMetadata, getFaqJsonLd, getHomeJsonLd } from "@/lib/seo";
+import { FaqSection, PORTFOLIO_FAQS } from "@/components/faq-section";
 
 export const metadata: Metadata = {
   ...buildPageMetadata({
@@ -29,6 +30,7 @@ export default function Home() {
   return (
     <TerminalProvider>
       <JsonLd data={getHomeJsonLd()} />
+      <JsonLd data={getFaqJsonLd(PORTFOLIO_FAQS)} />
       <main className="relative min-h-screen bg-slate-50 dark:bg-[#070A11] bg-grid-pattern selection:bg-cyan-500/20 selection:text-cyan-900 dark:selection:text-cyan-300 transition-colors duration-200">
         {/* Top ambient glow */}
         <div className="absolute top-0 inset-x-0 h-96 bg-gradient-to-b from-sky-200/30 dark:from-cyan-950/20 via-transparent to-transparent pointer-events-none -z-10" />
@@ -49,6 +51,9 @@ export default function Home() {
 
           {/* Experience Timeline */}
           <ExperienceSection />
+
+          {/* Engagement Comparison & FAQ */}
+          <FaqSection />
 
           {/* Contact & Connect */}
           <ContactSection />
