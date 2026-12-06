@@ -6,10 +6,11 @@ import { buildPageMetadata } from "@/lib/seo";
 import { Footer } from "@/components/footer";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Engineering Services",
+  title: "Engineering Services — Next.js, AI Automation & Linux Systems | Hanzla Ahmad",
   description:
-    "Software engineering services for web platforms, AI workflows, Linux daemons, and retail operations systems.",
+    "Freelance engineering services from Hanzla Ahmad: Next.js web platforms, AI workflows and automation, Linux daemons and IPC, and retail operations systems — fixed-scope builds and embedded contracts, remote worldwide.",
   canonical: "/services",
+  ogTitle: "Engineering Services — Next.js, AI Automation & Linux Systems",
 });
 
 export default function ServicesPage() {
