@@ -116,4 +116,23 @@ describe("Agent-readiness & AI SEO endpoints", () => {
       );
     }
   });
+
+  it("negotiates text/markdown on discovery routes (/case-studies, /services, /articles, /tools)", async () => {
+    for (const path of [
+      "/case-studies",
+      "/case-studies/wa-agent-deterministic-whatsapp-control-plane",
+      "/services",
+      "/services/ai-automation",
+      "/articles",
+      "/articles/deterministic-control-plane-for-cli-agents",
+      "/tools",
+    ]) {
+      const res = await fetch(`${BASE_URL}${path}`, {
+        headers: { Accept: "text/markdown" },
+      });
+      assert.equal(res.status, 200, `${path} should return 200 for text/markdown`);
+      assert.match(res.headers.get("content-type") ?? "", /text\/markdown/i);
+      assert.match(res.headers.get("vary") ?? "", /accept/i);
+    }
+  });
 });

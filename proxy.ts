@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
+import { getArticle, getCaseStudy, getService } from "@/lib/content";
 
 const KNOWN_PAGE_ROUTES = new Set([
   "/",
@@ -7,6 +8,14 @@ const KNOWN_PAGE_ROUTES = new Set([
   "/resume",
   "/about",
   "/privacy",
+  "/case-studies",
+  "/services",
+  "/articles",
+  "/tools",
+  "/ask-my-portfolio",
+  "/job-matcher",
+  "/engineering-graph",
+  "/engineering-playground",
   "/nord",
 ]);
 
@@ -21,6 +30,15 @@ function prefersMarkdown(acceptHeader: string | null): boolean {
 function isKnownRoute(pathname: string): boolean {
   if (KNOWN_PAGE_ROUTES.has(pathname)) return true;
   if (pathname.startsWith("/nord/")) return true;
+  if (pathname.startsWith("/case-studies/")) {
+    return Boolean(getCaseStudy(pathname.slice("/case-studies/".length)));
+  }
+  if (pathname.startsWith("/services/")) {
+    return Boolean(getService(pathname.slice("/services/".length)));
+  }
+  if (pathname.startsWith("/articles/")) {
+    return Boolean(getArticle(pathname.slice("/articles/".length)));
+  }
   return false;
 }
 
