@@ -265,6 +265,22 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
     ]
   },
   {
+    "name": "florariuM",
+    "url": "https://github.com/hanzlaahmadcheema/florariuM",
+    "isPublic": true,
+    "language": "HTML",
+    "description": "Procedural 3D botanical atlas: 87 flower models, with bouquet building, growth, dedications, and a shared garden — a single self-contained HTML file with no build step or external dependencies.",
+    "topics": [
+      "3d",
+      "botanical",
+      "flowers",
+      "github-pages",
+      "html5",
+      "procedural-generation",
+      "webgl"
+    ]
+  },
+  {
     "name": "franchise-expense-system",
     "url": "https://github.com/hanzlaahmadcheema/franchise-expense-system",
     "isPublic": true,

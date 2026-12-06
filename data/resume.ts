@@ -644,5 +644,36 @@ export const DATA: ResumeData = {
           "PySide6 provides native desktop system tray styling and responsive alert sound integration.",
       },
     },
+    {
+      title: "florariuM — Procedural 3D Botanical Atlas",
+      category: "flagship",
+      href: "https://hanzlaahmadcheema.github.io/florariuM",
+      dates: "2026",
+      active: true,
+      description:
+        "Single-file procedural 3D botanical atlas: 87 representative flower models, with bouquet building, growth, dedications, a shared garden, and atmosphere controls — no build step and no external dependencies.",
+      technologies: ["WebGL", "JavaScript", "HTML", "CSS"],
+      links: [
+        {
+          type: "Live App",
+          href: "https://hanzlaahmadcheema.github.io/florariuM",
+          icon: "globe",
+        },
+        {
+          type: "Source Code",
+          href: "https://github.com/hanzlaahmadcheema/florariuM",
+          icon: "github",
+        },
+      ],
+      proofPoints: ["87 procedural flower models", "Zero-dependency single file", "Gift links and shared gardens"],
+      architecture: {
+        summary:
+          "One self-contained index.html rendering 87 procedural flower models in WebGL with a Canvas fallback; bouquet, growth, dedication, and garden state is serialized into shareable URL fragments, and local gardens persist in browser storage.",
+        tradeoffs:
+          "Procedural models are approximations, not certified botanical replicas; gift and garden links are not encrypted, so they carry no sensitive information.",
+        stackChoice:
+          "Raw WebGL with no libraries or build step keeps the whole atlas in a single file that runs anywhere, including GitHub Pages.",
+      },
+    },
   ],
 };
