@@ -4,7 +4,7 @@ export const PORTFOLIO_FAQS: readonly FaqEntry[] = [
   {
     question: "What freelance and contract services does Hanzla Ahmad provide?",
     answer:
-      "Hanzla Ahmad builds production Next.js and TypeScript web applications, AI agent pipelines and workflow automations, headless Linux background daemons, and cross-platform Flutter or Electron apps for startups, agencies, and product teams.",
+      "Hanzla Ahmad builds production Next.js and TypeScript web applications, AI agent pipelines and workflow automations, headless Linux background daemons, and cross-platform Flutter apps for startups, agencies, and product teams.",
   },
   {
     question: "Where is Hanzla Ahmad based, and which timezones are supported?",
@@ -19,7 +19,7 @@ export const PORTFOLIO_FAQS: readonly FaqEntry[] = [
   {
     question: "What is the primary technology stack for new client projects?",
     answer:
-      "The core web stack uses Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS, Node.js, and PostgreSQL, alongside Python and Gemini/OpenAI APIs for AI automation and Flutter or Electron for mobile and desktop builds.",
+      "The core web stack uses Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS, Node.js, and PostgreSQL, alongside Python and Gemini/OpenAI APIs for AI automation and Flutter for mobile builds.",
   },
   {
     question: "How can I review code quality or start a project?",
