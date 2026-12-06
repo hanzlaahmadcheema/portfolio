@@ -8,7 +8,7 @@ import { Footer } from "@/components/footer";
 export const metadata: Metadata = buildPageMetadata({
   title: "About",
   description:
-    "Engineering background, freelance delivery model, and technical practice of Hanzla Ahmad — Full-Stack, Next.js, and AI Systems Engineer.",
+    "Engineering background, freelance delivery model, and technical practice of Hanzla Ahmad — Full-Stack & AI Developer.",
   canonical: `${SITE_URL}/about`,
   ogType: "profile",
 });
