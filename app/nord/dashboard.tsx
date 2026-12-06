@@ -19,6 +19,8 @@ const SESSION_2_FOLDER_URL =
 
 const QUIZ_URL = "https://ha-reqforge.vercel.app/form/pub_v2s9tw77";
 
+const MEET_URL = "https://meet.google.com/urr-twvx-kbs";
+
 const PROMPT_1 = `I am creating an app, and you are my planning assistant. Do not write any code yet.
 
 Step 1 — Ask me what app I want to build. Ask me in two ways:
@@ -266,6 +268,15 @@ export default function Dashboard({
                 </li>
               </ol>
               <div className="flex flex-wrap gap-2 pt-1">
+                <a
+                  href={MEET_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono font-bold rounded-xl bg-sky-600 hover:bg-sky-500 dark:bg-cyan-600 dark:hover:bg-cyan-500 text-white shadow-sm transition-colors"
+                >
+                  <Video className="w-4 h-4" />
+                  Join the meeting
+                </a>
                 <a
                   href={SESSION_2_FOLDER_URL}
                   target="_blank"
