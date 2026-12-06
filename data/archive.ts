@@ -91,31 +91,7 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
       "web-page"
     ]
   },
-  {
-    "name": "bissonnet-medical-center-preview",
-    "url": "https://github.com/hanzlaahmadcheema/bissonnet-medical-center-preview",
-    "isPublic": true,
-    "language": "TypeScript",
-    "description": "",
-    "topics": []
-  },
-  {
-    "name": "brando-chiropractic-preview",
-    "url": "https://github.com/hanzlaahmadcheema/brando-chiropractic-preview",
-    "isPublic": true,
-    "language": "N/A",
-    "description": "",
-    "topics": []
-  },
-  {
-    "name": "bright-value-dental-preview",
-    "url": "https://github.com/hanzlaahmadcheema/bright-value-dental-preview",
-    "isPublic": true,
-    "language": "N/A",
-    "description": "",
-    "topics": []
-  },
-  {
+        {
     "name": "BulletEcho2D",
     "url": "https://github.com/hanzlaahmadcheema/BulletEcho2D",
     "isPublic": true,
@@ -130,15 +106,7 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
       "unity3d"
     ]
   },
-  {
-    "name": "cake-o-clock-preview",
-    "url": "https://github.com/hanzlaahmadcheema/cake-o-clock-preview",
-    "isPublic": true,
-    "language": "N/A",
-    "description": "Preview website for Cake O'Clock, hobby baker in Avery Ranch, Austin, Texas",
-    "topics": []
-  },
-  {
+    {
     "name": "Car-Rental-System",
     "url": "https://github.com/hanzlaahmadcheema/Car-Rental-System",
     "isPublic": true,
@@ -199,15 +167,7 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
       "react"
     ]
   },
-  {
-    "name": "drews-place-preview",
-    "url": "https://github.com/hanzlaahmadcheema/drews-place-preview",
-    "isPublic": true,
-    "language": "N/A",
-    "description": "",
-    "topics": []
-  },
-  {
+    {
     "name": "E-Voting-System",
     "url": "https://github.com/hanzlaahmadcheema/E-Voting-System",
     "isPublic": true,
@@ -350,15 +310,7 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
     "description": "Config, README, and profile showcase for Hanzla Ahmad (@hanzlaahmadcheema)",
     "topics": []
   },
-  {
-    "name": "house-of-sweets-and-treats-preview",
-    "url": "https://github.com/hanzlaahmadcheema/house-of-sweets-and-treats-preview",
-    "isPublic": true,
-    "language": "N/A",
-    "description": "",
-    "topics": []
-  },
-  {
+    {
     "name": "KernalX",
     "url": "https://github.com/hanzlaahmadcheema/KernalX",
     "isPublic": true,
@@ -416,23 +368,7 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
       "video-downloader"
     ]
   },
-  {
-    "name": "mary-butlers-granddaughter-preview",
-    "url": "https://github.com/hanzlaahmadcheema/mary-butlers-granddaughter-preview",
-    "isPublic": true,
-    "language": "N/A",
-    "description": "",
-    "topics": []
-  },
-  {
-    "name": "moms-sweet-lab-preview",
-    "url": "https://github.com/hanzlaahmadcheema/moms-sweet-lab-preview",
-    "isPublic": true,
-    "language": "N/A",
-    "description": "Preview website for Mom's Sweet Lab, home bakery in Kyle, Texas",
-    "topics": []
-  },
-  {
+      {
     "name": "movie-app",
     "url": "https://github.com/hanzlaahmadcheema/movie-app",
     "isPublic": true,
@@ -448,15 +384,7 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
       "tmdb-api"
     ]
   },
-  {
-    "name": "nasa-chiropractic-preview",
-    "url": "https://github.com/hanzlaahmadcheema/nasa-chiropractic-preview",
-    "isPublic": true,
-    "language": "N/A",
-    "description": "Preview redesign concept for Nasa Chiropractic, Webster TX \u2014 built from public information.",
-    "topics": []
-  },
-  {
+    {
     "name": "OnlineShoppingSystem",
     "url": "https://github.com/hanzlaahmadcheema/OnlineShoppingSystem",
     "isPublic": true,
@@ -485,15 +413,7 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
       "tasm"
     ]
   },
-  {
-    "name": "pashias-sweet-treats-preview",
-    "url": "https://github.com/hanzlaahmadcheema/pashias-sweet-treats-preview",
-    "isPublic": true,
-    "language": "N/A",
-    "description": "",
-    "topics": []
-  },
-  {
+    {
     "name": "pepsi-stock-balance",
     "url": "https://github.com/hanzlaahmadcheema/pepsi-stock-balance",
     "isPublic": true,
@@ -508,23 +428,7 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
       "stock-balance"
     ]
   },
-  {
-    "name": "petrans-salzburg-preview",
-    "url": "https://github.com/hanzlaahmadcheema/petrans-salzburg-preview",
-    "isPublic": true,
-    "language": "HTML",
-    "description": "Preview website for PETRANS Taxi & Tour Salzburg (Omer Farooq) \u2014 Next.js static export",
-    "topics": []
-  },
-  {
-    "name": "phoenix-rise-preview",
-    "url": "https://github.com/hanzlaahmadcheema/phoenix-rise-preview",
-    "isPublic": true,
-    "language": "N/A",
-    "description": "Preview website for Phoenix Rise Home Improvement & Roofing (Spring, TX) \u2014 Next.js static site",
-    "topics": []
-  },
-  {
+      {
     "name": "portfolio",
     "url": "https://github.com/hanzlaahmadcheema/portfolio",
     "isPublic": true,
@@ -587,23 +491,7 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
       "shop-management"
     ]
   },
-  {
-    "name": "simos-diner-preview",
-    "url": "https://github.com/hanzlaahmadcheema/simos-diner-preview",
-    "isPublic": true,
-    "language": "N/A",
-    "description": "",
-    "topics": []
-  },
-  {
-    "name": "smiles-dental-care-preview",
-    "url": "https://github.com/hanzlaahmadcheema/smiles-dental-care-preview",
-    "isPublic": true,
-    "language": "TypeScript",
-    "description": "Preview website for Smiles Dental Care (Houston, TX) \u2014 Next.js + Tailwind. Built as a client preview; the clinic reviews and corrects details before launch.",
-    "topics": []
-  },
-  {
+      {
     "name": "sms-forwarder",
     "url": "https://github.com/hanzlaahmadcheema/sms-forwarder",
     "isPublic": true,
@@ -646,15 +534,7 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
       "widget"
     ]
   },
-  {
-    "name": "too-sweet-preview",
-    "url": "https://github.com/hanzlaahmadcheema/too-sweet-preview",
-    "isPublic": true,
-    "language": "TypeScript",
-    "description": "",
-    "topics": []
-  },
-  {
+    {
     "name": "turkish-app",
     "url": "https://github.com/hanzlaahmadcheema/turkish-app",
     "isPublic": true,
@@ -686,15 +566,7 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
       "whatsapp"
     ]
   },
-  {
-    "name": "wendys-sweet-treats-preview",
-    "url": "https://github.com/hanzlaahmadcheema/wendys-sweet-treats-preview",
-    "isPublic": true,
-    "language": "N/A",
-    "description": "Preview website for Wendy's Sweet Treats (home bakery, Kyle/Austin TX)",
-    "topics": []
-  },
-  {
+    {
     "name": "whatsapp-cli",
     "url": "https://github.com/hanzlaahmadcheema/whatsapp-cli",
     "isPublic": true,
