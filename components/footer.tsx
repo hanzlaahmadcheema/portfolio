@@ -1,10 +1,19 @@
 import React from "react";
 import Link from "next/link";
+import { cacheLife } from "next/cache";
 import { DATA } from "@/data/resume";
 import { FileText, Download, Archive, BookOpen, Wrench, PenLine, Sparkles } from "lucide-react";
 import { ARCHIVE_PROJECTS } from "@/data/archive";
 
-export function Footer() {
+async function getCopyrightYear() {
+  "use cache";
+  cacheLife("days");
+  return new Date().getFullYear();
+}
+
+export async function Footer() {
+  const copyrightYear = await getCopyrightYear();
+
   return (
     <footer className="pt-8 pb-28 border-t border-slate-200 dark:border-slate-900 text-center text-xs font-mono text-slate-500 space-y-3">
       <div className="flex items-center justify-center gap-2">
@@ -77,7 +86,7 @@ export function Footer() {
       </div>
 
       <p className="text-slate-600 dark:text-slate-400">
-        © {new Date().getFullYear()} {DATA.name} ({DATA.alias}). Engineered with Next.js 16, React 19, TypeScript &amp; Tailwind CSS.
+        © {copyrightYear} {DATA.name} ({DATA.alias}). Engineered with Next.js 16, React 19, TypeScript &amp; Tailwind CSS.
       </p>
       <p className="text-[11px] text-slate-400 dark:text-slate-600">
         Deterministic Control Planes • Distributed Ledgers • Generative AI Pipelines
