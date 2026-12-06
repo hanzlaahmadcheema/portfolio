@@ -46,7 +46,7 @@ The public GitHub READMEs for WA-Agent, Franchise Expense Management System, Pep
 The GitHub profile README was reviewed for identity and stack consistency. External editing was not performed. LinkedIn profile access was not available. Suggested canonical details for future synchronization:
 
 - **Name:** Hanzla Ahmad
-- **Headline:** Full-Stack & Systems Software Engineer
+- **Headline:** Full-Stack & AI Developer
 - **Focus:** Web platforms, Linux services, AI workflows, and operational data systems
 - **Contact:** `hello@hanzlaahmad.com` · `linkedin.com/in/hanzlaahmadcheema` · `github.com/hanzlaahmadcheema`
 - **Primary stack wording:** Next.js, React, TypeScript, Node.js, Python, Linux, PostgreSQL, SQLite, Firebase, and AI workflows. Use a project-specific stack where it differs.

@@ -1,6 +1,6 @@
 # Hanzla Ahmad (Cheemæ) — Engineering Portfolio
 
-> **Full-Stack & Systems Developer**  
+> **Full-Stack & AI Developer**  
 > Focused on resilient software platforms, deterministic Linux daemons, and production AI pipelines.
 
 [![Next.js 16](https://img.shields.io/badge/Next.js-16.4.3-black?style=flat-square&logo=next.js)](https://nextjs.org/)

@@ -1,12 +1,12 @@
 # HANZLA AHMAD
-**Full-Stack & Systems Software Engineer**  
+**Full-Stack & AI Developer**  
 Lahore, Pakistan | +92 326 6900001 | hello@hanzlaahmad.com  
 [Portfolio: hanzlaahmad.com](https://hanzlaahmad.com) | [LinkedIn: linkedin.com/in/hanzlaahmadcheema](https://linkedin.com/in/hanzlaahmadcheema) | [GitHub: github.com/hanzlaahmadcheema](https://github.com/hanzlaahmadcheema)
 
 ---
 
 ## PROFESSIONAL SUMMARY
-Full-Stack & Systems Software Engineer building web platforms, Linux background services, and AI workflows. Experienced with type-safe architectures using Next.js, React, and TypeScript, low-level Unix services using WebSockets and IPC, and database-backed applications with PostgreSQL and SQLite. Work spans requirements, implementation, and deployment to Linux VPS environments.
+Full-Stack & AI Developer building web platforms, Linux background services, and AI workflows. Experienced with type-safe architectures using Next.js, React, and TypeScript, low-level Unix services using WebSockets and IPC, and database-backed applications with PostgreSQL and SQLite. Work spans requirements, implementation, and deployment to Linux VPS environments.
 
 ---
 

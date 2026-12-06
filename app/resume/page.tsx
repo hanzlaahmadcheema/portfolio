@@ -23,14 +23,14 @@ import { Footer } from "@/components/footer";
 import { FloatingDock } from "@/components/floating-dock";
 
 const RAW_RESUME_TEXT = `# HANZLA AHMAD
-Full-Stack & Systems Software Engineer
+Full-Stack & AI Developer
 Lahore, Pakistan | +92 326 6900001 | hello@hanzlaahmad.com
 Portfolio: https://hanzlaahmad.com | LinkedIn: https://linkedin.com/in/hanzlaahmadcheema | GitHub: https://github.com/hanzlaahmadcheema
 
 ================================================================================
 PROFESSIONAL SUMMARY
 ================================================================================
-Full-Stack & Systems Software Engineer building production web platforms, Linux background services, and AI workflows. Experienced with type-safe architectures using Next.js, React, and TypeScript, low-level Unix services using WebSockets and IPC, and database-backed applications with PostgreSQL and SQLite. Work spans requirements, implementation, and deployment to Linux VPS environments.
+Full-Stack & AI Developer building production web platforms, Linux background services, and AI workflows. Experienced with type-safe architectures using Next.js, React, and TypeScript, low-level Unix services using WebSockets and IPC, and database-backed applications with PostgreSQL and SQLite. Work spans requirements, implementation, and deployment to Linux VPS environments.
 
 ================================================================================
 TECHNICAL SKILLS
@@ -182,7 +182,7 @@ export default function ResumePage() {
                 <span>Hanzla Ahmad — Official ATS Resume</span>
               </h1>
               <p className="text-xs text-slate-500 dark:text-slate-400 font-mono mt-0.5">
-                Full-Stack &amp; Systems Software Engineer • Updated December 2026
+                Full-Stack &amp; AI Developer • Updated December 2026
               </p>
             </div>
 
@@ -354,7 +354,7 @@ export default function ResumePage() {
                 PROFESSIONAL SUMMARY
               </h2>
               <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed print:text-black">
-                Full-Stack &amp; Systems Software Engineer building production web platforms, Linux background services, and AI workflows. Experienced with type-safe architectures using Next.js, React, and TypeScript, low-level Unix services using WebSockets and IPC, and database-backed applications with PostgreSQL and SQLite. Work spans requirements, implementation, and deployment to Linux VPS environments.
+                Full-Stack &amp; AI Developer building production web platforms, Linux background services, and AI workflows. Experienced with type-safe architectures using Next.js, React, and TypeScript, low-level Unix services using WebSockets and IPC, and database-backed applications with PostgreSQL and SQLite. Work spans requirements, implementation, and deployment to Linux VPS environments.
               </p>
             </section>
 

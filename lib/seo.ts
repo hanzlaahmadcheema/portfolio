@@ -16,7 +16,7 @@ export const DEFAULT_OG_IMAGE = {
   url: "/og-image.png",
   width: 1200,
   height: 630,
-  alt: "Hanzla Ahmad — Freelance Full-Stack, Next.js & AI Systems Engineer",
+  alt: "Hanzla Ahmad — Full-Stack & AI Developer",
   type: "image/png",
 } as const;
 
@@ -108,9 +108,9 @@ function buildPersonNode() {
     "@id": PERSON_ID,
     name: DATA.name,
     alternateName: [DATA.alias, "hanzlaahmadcheema"],
-    jobTitle: "Freelance Full-Stack, Next.js & Systems Engineer",
+    jobTitle: "Full-Stack & AI Developer",
     description:
-      "Freelance Full-Stack and Systems Software Engineer building Next.js web platforms, AI agent pipelines, Linux daemons, and custom retail/POS systems.",
+      "Full-Stack & AI Developer building Next.js web platforms, AI agent pipelines, Linux daemons, and custom retail/POS systems.",
     url: SITE_URL,
     image: `${SITE_URL}/avatar.jpg`,
     email: `mailto:${DATA.contact.email}`,
@@ -155,7 +155,7 @@ export function getHomeJsonLd() {
       {
         "@type": "ProfessionalService",
         "@id": SERVICE_ID,
-        name: "Hanzla Ahmad — Freelance Full-Stack, Next.js & AI Engineering",
+        name: "Hanzla Ahmad — Full-Stack & AI Developer",
         url: SITE_URL,
         image: `${SITE_URL}/og-image.png`,
         provider: { "@id": PERSON_ID },
@@ -226,7 +226,7 @@ export function getHomeJsonLd() {
         ],
         url: SITE_URL,
         description:
-          "Hire freelance Full-Stack & Systems Engineer Hanzla Ahmad for Next.js web platforms, AI automation, Linux daemons, and custom business systems.",
+          "Hire Full-Stack & AI Developer Hanzla Ahmad for Next.js web platforms, AI automation, Linux daemons, and custom business systems.",
         publisher: { "@id": PERSON_ID },
         author: { "@id": PERSON_ID },
       },
@@ -234,7 +234,7 @@ export function getHomeJsonLd() {
         "@type": "ProfilePage",
         "@id": `${SITE_URL}/#profilepage`,
         url: SITE_URL,
-        name: "Hanzla Ahmad — Freelance Full-Stack, Next.js & AI Engineer",
+        name: "Hanzla Ahmad — Full-Stack & AI Developer",
         mainEntity: { "@id": PERSON_ID },
         isPartOf: { "@id": WEBSITE_ID },
       },
@@ -311,9 +311,9 @@ export function getResumeJsonLd() {
         "@type": "ProfilePage",
         "@id": `${SITE_URL}/resume#profile`,
         url: `${SITE_URL}/resume`,
-        name: "Resume — Full-Stack, Next.js & AI Engineer | Hanzla Ahmad",
+        name: "Resume — Full-Stack & AI Developer | Hanzla Ahmad",
         description:
-          "Official ATS-compliant resume and technical experience of freelance Full-Stack & Systems Engineer Hanzla Ahmad.",
+          "Official ATS-compliant resume and technical experience of Full-Stack & AI Developer Hanzla Ahmad.",
         isPartOf: { "@id": WEBSITE_ID },
         mainEntity: { "@id": PERSON_ID },
       },

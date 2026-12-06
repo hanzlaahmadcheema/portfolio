@@ -37,13 +37,13 @@ const ROOT_VFS: VFSNode = {
       size: "1.4KB",
       permissions: "-rw-r--r--",
       modified: "Oct 25 12:00",
-      content: `Hanzla Ahmad (Cheemæ) — Full-Stack & Systems Developer
+      content: `Hanzla Ahmad (Cheemæ) — Full-Stack & AI Developer
 Location: Lahore, Pakistan • Asia/Karachi (PKT / UTC+5)
 Status: Available for high-impact contracts & systems engineering
 
 ENGINEERING PHILOSOPHY:
 =======================
-Full-Stack & Systems Software Engineer working on web platforms, Linux services,
+Full-Stack & AI Developer working on web platforms, Linux services,
 and AI workflows. My work includes
 in bridging low-level system environments with modern web architectures—delivering
 applications that remain stable under real operational pressure.
@@ -71,7 +71,7 @@ from schema design to production monitoring.`,
 
 export const engineer = {
   name: "Hanzla Ahmad",
-  role: "Full-Stack & Systems Developer",
+  role: "Full-Stack & AI Developer",
   location: "Lahore, Pakistan (UTC+5)",
   status: "Available for high-impact contracts & systems engineering",
   
@@ -162,7 +162,7 @@ Format: Adobe PDF`,
       permissions: "-rw-r--r--",
       modified: "Oct 28 18:48",
       content: `# HANZLA AHMAD
-Full-Stack & Systems Software Engineer
+Full-Stack & AI Developer
 Lahore, Pakistan | +92 326 6900001 | hello@hanzlaahmad.com
 Portfolio: https://hanzlaahmad.com | LinkedIn: https://linkedin.com/in/hanzlaahmadcheema | GitHub: https://github.com/hanzlaahmadcheema
 
@@ -171,7 +171,7 @@ Portfolio: https://hanzlaahmad.com | LinkedIn: https://linkedin.com/in/hanzlaahm
 [Download DOCX]:  https://hanzlaahmad.com/resume.docx
 
 PROFESSIONAL SUMMARY:
-Full-Stack & Systems Software Engineer building web platforms, Linux background services, and AI workflows.
+Full-Stack & AI Developer building web platforms, Linux background services, and AI workflows.
 
 EXPERIENCE:
 - HA Entertainment — Founder & Lead Systems Engineer (Jun 2020 – Present)
@@ -1473,7 +1473,7 @@ export function TerminalModal({ isOpen, onClose }: TerminalModalProps) {
         outputNode = (
           <div className="space-y-1 text-slate-300 font-mono text-xs">
             <div className="text-emerald-400 font-bold">hanzla (UID 1000, GID 1000)</div>
-            <div className="text-slate-400">Full-Stack & Systems Developer // Cheemæ</div>
+            <div className="text-slate-400">Full-Stack & AI Developer // Cheemæ</div>
             <div className="text-slate-400">Host: cheema-node (Ubuntu 24.04 LTS x86_64)</div>
           </div>
         );

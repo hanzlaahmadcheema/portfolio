@@ -25,7 +25,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Hanzla Ahmad — Freelance Full-Stack, Next.js & AI Engineer",
+    default: "Hanzla Ahmad — Full-Stack & AI Developer",
     template: `%s | ${SITE_NAME}`,
   },
   description:
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   manifest: "/manifest.webmanifest",
   openGraph: {
     ...SHARED_OPEN_GRAPH,
-    title: "Hanzla Ahmad — Freelance Full-Stack, Next.js & AI Engineer",
+    title: "Hanzla Ahmad — Full-Stack & AI Developer",
     description:
       "Hire Hanzla Ahmad for freelance Next.js & TypeScript web platforms, AI agent pipelines, and Linux backend systems.",
     url: SITE_URL,
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     ...SHARED_TWITTER,
-    title: "Hanzla Ahmad — Freelance Full-Stack, Next.js & AI Engineer",
+    title: "Hanzla Ahmad — Full-Stack & AI Developer",
     description:
       "Hire Hanzla Ahmad for freelance Next.js & TypeScript web platforms, AI agent pipelines, and Linux backend systems.",
   },

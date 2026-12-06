@@ -74,7 +74,7 @@ export function HeroSection({ onOpenTerminal }: HeroSectionProps) {
                 ({DATA.alias})
               </span>{" "}
               <span className="block mt-1.5 text-base sm:text-xl text-sky-600 dark:text-cyan-400 font-mono font-medium tracking-normal">
-                Freelance Full-Stack, Next.js &amp; Systems Engineer
+                Full-Stack & AI Developer
               </span>
             </h1>
           </div>
@@ -100,7 +100,7 @@ export function HeroSection({ onOpenTerminal }: HeroSectionProps) {
           <div className="relative w-36 h-36 sm:w-44 sm:h-44 md:w-52 md:h-52 rounded-2xl overflow-hidden border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-xl dark:shadow-2xl">
             <Image
               src={DATA.avatarUrl}
-              alt={`${DATA.name} — Freelance Full-Stack & Systems Engineer`}
+              alt={`${DATA.name} — Full-Stack & AI Developer`}
               fill
               preload
               sizes="(max-width: 640px) 144px, (max-width: 768px) 176px, 208px"

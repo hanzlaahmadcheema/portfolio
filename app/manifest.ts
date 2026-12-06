@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Hanzla Ahmad — Freelance Full-Stack, Next.js & AI Engineer",
+    name: "Hanzla Ahmad — Full-Stack & AI Developer",
     short_name: "Hanzla Ahmad",
     description:
       "Hire Hanzla Ahmad for freelance Next.js & TypeScript web platforms, AI agent pipelines, and Linux backend systems.",

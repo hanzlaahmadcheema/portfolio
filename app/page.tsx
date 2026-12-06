@@ -16,14 +16,14 @@ import { FaqSection, PORTFOLIO_FAQS } from "@/components/faq-section";
 
 export const metadata: Metadata = {
   ...buildPageMetadata({
-    title: "Hanzla Ahmad — Freelance Full-Stack, Next.js & AI Engineer",
+    title: "Hanzla Ahmad — Full-Stack & AI Developer",
     description:
       "Hire Hanzla Ahmad for freelance Next.js & TypeScript web platforms, AI agent pipelines, Linux daemons, and custom POS/e-commerce systems. Remote worldwide.",
     canonical: "/",
-    ogTitle: "Hanzla Ahmad — Freelance Full-Stack, Next.js & AI Engineer",
+    ogTitle: "Hanzla Ahmad — Full-Stack & AI Developer",
   }),
   title: {
-    absolute: "Hanzla Ahmad — Freelance Full-Stack, Next.js & AI Engineer",
+    absolute: "Hanzla Ahmad — Full-Stack & AI Developer",
   },
 };
 

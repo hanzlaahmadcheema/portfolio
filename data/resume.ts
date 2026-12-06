@@ -83,7 +83,7 @@ export const DATA: ResumeData = {
   location: "Lahore, Pakistan",
   locationLink: "https://www.google.com/maps/place/Lahore,+Pakistan",
   timezone: "Asia/Karachi",
-  headline: "Full-Stack & Systems Software Engineer",
+  headline: "Full-Stack & AI Developer",
 
   // Shared positioning used by the site, resume, and machine-readable profile.
   overview: [
