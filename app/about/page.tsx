@@ -41,12 +41,14 @@ export default function AboutPage() {
           <h2 className="text-xl font-semibold text-slate-900 dark:text-slate-100">
             Who I Am &amp; What I Build
           </h2>
-          <p>{DATA.overview}</p>
+          {DATA.overview.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
           <p>
             Across {ARCHIVE_PROJECTS.length} public and production repositories, my work spans
             Next.js and TypeScript web applications, AI workflows with
             structured tool calling, headless Linux automation daemons, and custom cross-platform
-            applications built with Flutter and Electron.
+            applications built with Flutter.
           </p>
         </section>
 
