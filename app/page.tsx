@@ -7,6 +7,7 @@ import { HiringSection } from "@/components/hiring-section";
 import { ExperienceSection } from "@/components/experience-section";
 import { ContactSection } from "@/components/contact-section";
 import { DiscoveryLinks } from "@/components/discovery-links";
+import { ServicesSection } from "@/components/services-section";
 import { FloatingDock } from "@/components/floating-dock";
 import { Footer } from "@/components/footer";
 import { TerminalProvider } from "@/components/terminal-context";
@@ -46,6 +47,9 @@ export default function Home() {
 
           {/* Production Proof of Work (Flagship Systems & Portals) */}
           <ProjectsSection />
+
+          {/* Engineering Services (Project Work) */}
+          <ServicesSection />
 
           <DiscoveryLinks />
 
