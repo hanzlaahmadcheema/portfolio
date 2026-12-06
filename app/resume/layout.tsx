@@ -5,7 +5,7 @@ import { buildPageMetadata, getResumeJsonLd } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: "Resume — Full-Stack & AI Developer",
   description:
-    "ATS-compliant resume and technical track record of Full-Stack & AI Developer Hanzla Ahmad (Next.js, TypeScript, Python, PostgreSQL, Linux).",
+    "ATS-compliant resume and technical track record of freelance Full-Stack & AI Developer Hanzla Ahmad (Next.js, TypeScript, Python, PostgreSQL, Linux).",
   canonical: "/resume",
   ogType: "profile",
   ogImageAlt: "Hanzla Ahmad Official Resume",

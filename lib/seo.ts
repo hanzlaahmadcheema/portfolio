@@ -226,7 +226,7 @@ export function getHomeJsonLd() {
         ],
         url: SITE_URL,
         description:
-          "Hire Full-Stack & AI Developer Hanzla Ahmad for Next.js web platforms, AI automation, Linux daemons, and custom business systems.",
+          "Hire freelance Full-Stack & AI Developer Hanzla Ahmad for Next.js web platforms, AI automation, Linux daemons, and custom business systems.",
         publisher: { "@id": PERSON_ID },
         author: { "@id": PERSON_ID },
       },
@@ -313,7 +313,7 @@ export function getResumeJsonLd() {
         url: `${SITE_URL}/resume`,
         name: "Resume — Full-Stack & AI Developer | Hanzla Ahmad",
         description:
-          "Official ATS-compliant resume and technical experience of Full-Stack & AI Developer Hanzla Ahmad.",
+          "Official ATS-compliant resume and technical experience of freelance Full-Stack & AI Developer Hanzla Ahmad.",
         isPartOf: { "@id": WEBSITE_ID },
         mainEntity: { "@id": PERSON_ID },
       },
