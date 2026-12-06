@@ -44,7 +44,7 @@ export default function AboutPage() {
           <p>{DATA.overview}</p>
           <p>
             Across {ARCHIVE_PROJECTS.length} public and production repositories, my work spans
-            high-performance Next.js and TypeScript web applications, AI agent pipelines with
+            Next.js and TypeScript web applications, AI workflows with
             structured tool calling, headless Linux automation daemons, and custom cross-platform
             applications built with Flutter and Electron.
           </p>

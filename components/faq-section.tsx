@@ -24,7 +24,7 @@ export const PORTFOLIO_FAQS: readonly FaqEntry[] = [
   {
     question: "How can I review code quality or start a project?",
     answer:
-      "You can inspect 50+ public repositories in the Projects Archive (/projects), review experience in the ATS Resume (/resume), or send a project brief via email at hanzlaahmadcheema@gmail.com or WhatsApp.",
+      "You can inspect the public repositories in the Projects Archive (/projects), review experience in the ATS Resume (/resume), or send a project brief via hello@hanzlaahmad.com or WhatsApp.",
   },
 ] as const;
 

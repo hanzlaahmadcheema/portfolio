@@ -1,9 +1,11 @@
 "use client";
 
 import React, { useState } from "react";
-import { ExternalLink, ChevronDown, Cpu, ShieldCheck } from "lucide-react";
+import Link from "next/link";
+import { ExternalLink, ChevronDown, Cpu, BookOpen } from "lucide-react";
 import { Github } from "@/components/icons";
 import { Project } from "@/data/resume";
+import { slugify } from "@/lib/content";
 
 interface ProjectCardProps {
   project: Project;
@@ -24,10 +26,10 @@ export function ProjectCard({ project }: ProjectCardProps) {
                 {project.title}
               </h3>
             </div>
-            {project.metrics && (
+            {project.proofPoints && (
               <div className="mt-1.5 inline-flex flex-wrap items-center gap-1.5 px-2.5 py-1 rounded text-[10px] sm:text-[11px] font-mono bg-sky-50 dark:bg-cyan-950/40 border border-sky-200 dark:border-cyan-800/50 text-sky-800 dark:text-cyan-300 leading-normal">
-                <ShieldCheck className="w-3 h-3 text-sky-600 dark:text-cyan-400 shrink-0" />
-                <span>{project.metrics}</span>
+                <BookOpen className="w-3 h-3 text-sky-600 dark:text-cyan-400 shrink-0" />
+                <span>{project.proofPoints.join(" · ")}</span>
               </div>
             )}
           </div>
@@ -111,6 +113,13 @@ export function ProjectCard({ project }: ProjectCardProps) {
 
       {/* Action Links Bar */}
       <div className="px-5 py-3 bg-slate-50/80 dark:bg-[#080C16] border-t border-slate-200 dark:border-slate-800/80 flex items-center gap-2">
+        <Link
+          href={`/case-studies/${slugify(project.title)}`}
+          className="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-lg text-[11px] font-mono font-semibold text-sky-700 dark:text-cyan-300 hover:bg-sky-100 dark:hover:bg-cyan-950/40 transition-colors"
+        >
+          <BookOpen className="w-3.5 h-3.5" />
+          Case study
+        </Link>
         {project.links.map((link) => {
           const isSource = link.type.toLowerCase().includes("source");
           return (

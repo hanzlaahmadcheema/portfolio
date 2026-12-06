@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import { track } from "@vercel/analytics";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -29,13 +30,13 @@ Portfolio: https://hanzlaahmad.com | LinkedIn: https://linkedin.com/in/hanzlaahm
 ================================================================================
 PROFESSIONAL SUMMARY
 ================================================================================
-Results-driven Full-Stack & Systems Software Engineer with 4+ years of hands-on experience building production web platforms, deterministic Linux background daemons, and Generative AI agent systems. Proven expertise engineering type-safe architectures with Next.js 15, React 19, and TypeScript, building low-level Unix services with WebSockets and IPC, and deploying tamper-resistant database platforms with PostgreSQL and SQLite. Experienced in managing the entire software lifecycle from requirements synthesis to containerized Linux VPS deployment.
+Full-Stack & Systems Software Engineer building production web platforms, Linux background services, and AI workflows. Experienced with type-safe architectures using Next.js, React, and TypeScript, low-level Unix services using WebSockets and IPC, and database-backed applications with PostgreSQL and SQLite. Work spans requirements, implementation, and deployment to Linux VPS environments.
 
 ================================================================================
 TECHNICAL SKILLS
 ================================================================================
 - Languages: TypeScript, JavaScript (ES6+), Python, C++, Java, Dart, SQL, Bash / Shell Scripting
-- Frontend & Web Platforms: Next.js 15 (App Router, Server Actions, RSC), React 19, Tailwind CSS, HTML5, CSS3, Vite, Responsive Design
+- Frontend & Web Platforms: Next.js (App Router, Server Actions, RSC), React, TypeScript, Tailwind CSS, HTML5, CSS3, Vite, Responsive Design
 - Backend & APIs: Node.js, Express.js, RESTful APIs, WebSockets, Prisma ORM, Microservices, Unix Domain Socket IPC
 - Databases & Storage: PostgreSQL, SQLite (WAL mode), MongoDB, Redis, Supabase, Cloud Firestore
 - AI & Agentic Systems: Google Gemini API, Claude API, LLM Function Calling, RAG (Retrieval-Augmented Generation), Prompt Engineering
@@ -46,20 +47,20 @@ PROFESSIONAL EXPERIENCE
 ================================================================================
 HA Entertainment | Founder & Lead Systems Engineer
 Jun 2020 – Present | Lahore, Pakistan
-- Architected and deployed full-stack digital media platforms and operational infrastructure serving active client workloads with sub-second response times.
-- Designed high-performance web frontends and microservices utilizing Next.js, React, Node.js, and TypeScript with strict type safety.
-- Provisioned and managed Linux VPS servers, configuring automated cron backups, Nginx reverse proxies, SSL/TLS certificates, and systemd services with 99.9% uptime.
-- Directed continuous delivery (CI/CD) pipelines across Vercel and bare-metal environments, ensuring zero-downtime production deployments.
+- Architected and deployed full-stack digital media platforms and operational infrastructure for client workloads.
+- Designed web frontends and application services with Next.js, React, Node.js, and TypeScript.
+- Provisioned and managed Linux VPS servers, configuring automated backups, Nginx reverse proxies, SSL/TLS certificates, and systemd services.
+- Directed continuous delivery pipelines across Vercel and Linux server environments.
 
 MedBills MBS | Information Technology Administrator
 Nov 2025 – Oct 2026 | Lahore, Pakistan
 - Administered core enterprise IT infrastructure, network security, and portal workflows supporting medical billing operations.
 - Enforced role-based access control (RBAC), end-to-end data encryption, and network firewall policies compliant with industry privacy standards.
-- Automated weekly database backups, system health monitoring scripts, and credential rotation protocols, resolving 100% of reported infrastructure tickets within SLA.
+- Automated database backups, system health monitoring scripts, and credential rotation protocols; supported infrastructure ticket resolution within SLA.
 
 Ajwa Mart Sweets & Bakers | IT Systems & POS Specialist
 Jul 2021 – Present | Chichawatni, Pakistan
-- Engineered Point-of-Sale (POS) synchronization and multi-branch retail inventory tracking across 140+ retail stock items.
+- Engineered Point-of-Sale (POS) synchronization and multi-branch retail inventory tracking.
 - Developed custom Shopify Liquid modules, optimizing checkout flow, cart performance, and responsive product catalog browsing.
 - Automated dual-shift end-of-day sales reconciliation workflows, eliminating discrepancies between register cash counts and inventory balances.
 
@@ -83,20 +84,19 @@ TypeScript, Node.js, Baileys WebSockets, Unix Domain Sockets, systemd, Linux | h
 - Architected dual-process daemon architecture with token-authenticated Unix Domain Socket IPC for secure command dispatching.
 - Implemented real-time bidirectional streaming of terminal stdout/stderr chunks with auto-reconnection and session persistence.
 
-ReqForge — AI Requirements Engineering & PRD Platform
-Next.js, React, TypeScript, Google Gemini 2.0 API, Tailwind CSS | https://github.com/hanzlaahmadcheema/ReqForge
-- Developed an AI Studio application that transforms ambiguous product briefs into structured, IEEE 830-compliant Software Requirement Specifications (SRS/PRD).
-- Designed multi-stage prompt orchestration pipelines with strict JSON schema validation and export capabilities (Markdown, PDF).
+ReqForge — AI Requirements Engineering Platform
+Next.js, TypeScript, Gemini API | https://github.com/hanzlaahmadcheema/ReqForge
+- The repository identifies this as an AI requirements engineering platform; its README does not currently document enough implementation detail to verify architecture or outcomes.
 
 Franchise Expense Reconciliation System
-Node.js, Express.js, PostgreSQL, Prisma ORM, Tailwind CSS | https://github.com/hanzlaahmadcheema/franchise-expense-system
-- Built an enterprise operational accounting system deployed in production at Jazz Franchise 7301 for daily petty cash and expense reconciliation.
-- Structured tamper-resistant audit logs and shift closure verification, ensuring 100% financial accuracy across physical cash handoffs.
+React, Vite, TypeScript, Firebase Authentication, Cloud Firestore, Firebase Functions | https://github.com/hanzlaahmadcheema/franchise-expense-system
+- Built an operational expense system with workbook import, daily activity, expenses, commissions, cash balances, reports, and backup workflows.
+- Used role-aware access and cloud persistence for shared franchise operations.
 
 Pepsi Stock Balance Portal
-Next.js 15, React, TypeScript, Prisma ORM, SQLite / PostgreSQL | https://github.com/hanzlaahmadcheema/pepsi-stock-balance
-- Built a commercial beverage distribution and inventory reconciliation platform tracking delivery truck stock vs empty crate returns.
-- Implemented real-time batch reconciliation algorithms preventing inventory variance across warehouse dispatch cycles.
+Next.js, React, TypeScript, Prisma ORM, SQLite / PostgreSQL | https://github.com/hanzlaahmadcheema/pepsi-stock-balance
+- Built route inventory workflows for dispatch, stock movement, returns, and variance reporting.
+- The repository documents SQLite and PostgreSQL support; measured accuracy and business impact are not reported.
 
 whatsapp-widget-daemon
 Node.js, Baileys, Unix Domain Sockets, Linux IPC | https://github.com/hanzlaahmadcheema/whatsapp-widget-daemon
@@ -169,7 +169,7 @@ export default function ResumePage() {
           {/* Verification Badge */}
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/50 text-emerald-700 dark:text-emerald-400 font-semibold">
             <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
-            <span>100% ATS-Verified • Workday / Taleo / Greenhouse Compliant</span>
+            <span>ATS-Friendly • Single-Column Resume</span>
           </div>
         </div>
 
@@ -182,7 +182,7 @@ export default function ResumePage() {
                 <span>Hanzla Ahmad — Official ATS Resume</span>
               </h1>
               <p className="text-xs text-slate-500 dark:text-slate-400 font-mono mt-0.5">
-                Full-Stack &amp; Systems Software Engineer • Updated November 2026
+                Full-Stack &amp; Systems Software Engineer • Updated December 2026
               </p>
             </div>
 
@@ -219,6 +219,7 @@ export default function ResumePage() {
             <a
               href="/resume.pdf"
               download="Hanzla_Ahmad_Resume_ATS.pdf"
+              onClick={() => track("resume_download", { format: "pdf", placement: "resume" })}
               className="flex items-center justify-center gap-2 px-4 py-2 text-xs font-mono font-bold rounded-lg bg-sky-600 hover:bg-sky-500 dark:bg-cyan-600 dark:hover:bg-cyan-500 text-white shadow-md shadow-sky-600/20 dark:shadow-cyan-950/30 transition-all hover:scale-[1.02] shrink-0"
               title="Download official ATS PDF version (2 pages, tagged PDF v1.4)"
             >
@@ -231,6 +232,7 @@ export default function ResumePage() {
             <a
               href="/resume.docx"
               download="Hanzla_Ahmad_Resume_ATS.docx"
+              onClick={() => track("resume_download", { format: "docx", placement: "resume" })}
               className="flex items-center justify-center gap-2 px-3.5 py-2 text-xs font-mono font-medium rounded-lg bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-700 transition-colors shrink-0"
               title="Download Microsoft Word .DOCX version for enterprise portals"
             >
@@ -352,7 +354,7 @@ export default function ResumePage() {
                 PROFESSIONAL SUMMARY
               </h2>
               <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed print:text-black">
-                Results-driven Full-Stack &amp; Systems Software Engineer with 4+ years of hands-on experience building production web platforms, deterministic Linux background daemons, and Generative AI agent systems. Proven expertise engineering type-safe architectures with Next.js 15, React 19, and TypeScript, building low-level Unix services with WebSockets and IPC, and deploying tamper-resistant database platforms with PostgreSQL and SQLite. Experienced in managing the entire software lifecycle from requirements synthesis to containerized Linux VPS deployment.
+                Full-Stack &amp; Systems Software Engineer building production web platforms, Linux background services, and AI workflows. Experienced with type-safe architectures using Next.js, React, and TypeScript, low-level Unix services using WebSockets and IPC, and database-backed applications with PostgreSQL and SQLite. Work spans requirements, implementation, and deployment to Linux VPS environments.
               </p>
             </section>
 
@@ -368,7 +370,7 @@ export default function ResumePage() {
                 </li>
                 <li>
                   <strong className="font-semibold text-slate-900 dark:text-slate-100 print:text-black">Frontend &amp; Web Platforms:</strong>{" "}
-                  Next.js 15 (App Router, Server Actions, RSC), React 19, Tailwind CSS, HTML5, CSS3, Vite, Responsive Design
+                  Next.js (App Router, Server Actions, RSC), React, TypeScript, Tailwind CSS, HTML5, CSS3, Vite, Responsive Design
                 </li>
                 <li>
                   <strong className="font-semibold text-slate-900 dark:text-slate-100 print:text-black">Backend &amp; APIs:</strong>{" "}
@@ -406,10 +408,10 @@ export default function ResumePage() {
                   </div>
                 </div>
                 <ul className="list-disc list-outside pl-4 space-y-1 text-xs text-slate-700 dark:text-slate-300 print:text-black">
-                  <li>Architected and deployed full-stack digital media platforms and operational infrastructure serving active client workloads with sub-second response times.</li>
-                  <li>Designed high-performance web frontends and microservices utilizing Next.js, React, Node.js, and TypeScript with strict type safety.</li>
-                  <li>Provisioned and managed Linux VPS servers, configuring automated cron backups, Nginx reverse proxies, SSL/TLS certificates, and systemd services with 99.9% uptime.</li>
-                  <li>Directed continuous delivery (CI/CD) pipelines across Vercel and bare-metal environments, ensuring zero-downtime production deployments.</li>
+                  <li>Architected and deployed full-stack digital media platforms and operational infrastructure for client workloads.</li>
+                  <li>Designed web frontends and application services with Next.js, React, Node.js, and TypeScript.</li>
+                  <li>Provisioned and managed Linux VPS servers, configuring automated backups, Nginx reverse proxies, SSL/TLS certificates, and systemd services.</li>
+                  <li>Directed continuous delivery pipelines across Vercel and Linux server environments.</li>
                 </ul>
               </div>
 
@@ -426,7 +428,7 @@ export default function ResumePage() {
                 <ul className="list-disc list-outside pl-4 space-y-1 text-xs text-slate-700 dark:text-slate-300 print:text-black">
                   <li>Administered core enterprise IT infrastructure, network security, and portal workflows supporting medical billing operations.</li>
                   <li>Enforced role-based access control (RBAC), end-to-end data encryption, and network firewall policies compliant with industry privacy standards.</li>
-                  <li>Automated weekly database backups, system health monitoring scripts, and credential rotation protocols, resolving 100% of reported infrastructure tickets within SLA.</li>
+                  <li>Automated database backups, system health monitoring scripts, and credential rotation protocols; supported infrastructure ticket resolution within SLA.</li>
                 </ul>
               </div>
 
@@ -441,7 +443,7 @@ export default function ResumePage() {
                   </div>
                 </div>
                 <ul className="list-disc list-outside pl-4 space-y-1 text-xs text-slate-700 dark:text-slate-300 print:text-black">
-                  <li>Engineered Point-of-Sale (POS) synchronization and multi-branch retail inventory tracking across 140+ retail stock items.</li>
+                  <li>Engineered Point-of-Sale (POS) synchronization and multi-branch retail inventory tracking.</li>
                   <li>Developed custom Shopify Liquid modules, optimizing checkout flow, cart performance, and responsive product catalog browsing.</li>
                   <li>Automated dual-shift end-of-day sales reconciliation workflows, eliminating discrepancies between register cash counts and inventory balances.</li>
                 </ul>
@@ -516,7 +518,7 @@ export default function ResumePage() {
               <div className="space-y-1.5">
                 <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 text-xs sm:text-sm">
                   <div className="font-bold text-slate-900 dark:text-white print:text-black">
-                    ReqForge — AI Requirements Engineering &amp; PRD Platform
+                    ReqForge — AI Requirements Engineering Platform
                   </div>
                   <a
                     href="https://github.com/hanzlaahmadcheema/ReqForge"
@@ -528,11 +530,10 @@ export default function ResumePage() {
                   </a>
                 </div>
                 <div className="text-[11px] font-mono text-slate-500 dark:text-slate-400 print:text-black italic">
-                  Next.js, React, TypeScript, Google Gemini 2.0 API, Tailwind CSS
+                  Next.js, TypeScript, Gemini API
                 </div>
                 <ul className="list-disc list-outside pl-4 space-y-1 text-xs text-slate-700 dark:text-slate-300 print:text-black">
-                  <li>Developed an AI Studio application that transforms ambiguous product briefs into structured, IEEE 830-compliant Software Requirement Specifications (SRS/PRD).</li>
-                  <li>Designed multi-stage prompt orchestration pipelines with strict JSON schema validation and export capabilities (Markdown, PDF).</li>
+                  <li>The repository identifies this as an AI requirements engineering platform; its README does not currently document enough implementation detail to verify architecture or outcomes.</li>
                 </ul>
               </div>
 
@@ -552,11 +553,11 @@ export default function ResumePage() {
                   </a>
                 </div>
                 <div className="text-[11px] font-mono text-slate-500 dark:text-slate-400 print:text-black italic">
-                  Node.js, Express.js, PostgreSQL, Prisma ORM, Tailwind CSS
+                  React, Vite, TypeScript, Firebase Authentication, Cloud Firestore, Firebase Functions
                 </div>
                 <ul className="list-disc list-outside pl-4 space-y-1 text-xs text-slate-700 dark:text-slate-300 print:text-black">
-                  <li>Built an enterprise operational accounting system deployed in production at Jazz Franchise 7301 for daily petty cash and expense reconciliation.</li>
-                  <li>Structured tamper-resistant audit logs and shift closure verification, ensuring 100% financial accuracy across physical cash handoffs.</li>
+                  <li>Built an operational expense system with workbook import, daily activity, expenses, commissions, cash balances, reports, and backup workflows.</li>
+                  <li>Used role-aware access and cloud persistence for shared franchise operations.</li>
                 </ul>
               </div>
 
@@ -576,11 +577,11 @@ export default function ResumePage() {
                   </a>
                 </div>
                 <div className="text-[11px] font-mono text-slate-500 dark:text-slate-400 print:text-black italic">
-                  Next.js 15, React, TypeScript, Prisma ORM, SQLite / PostgreSQL
+                  Next.js, React, TypeScript, Prisma ORM, SQLite / PostgreSQL
                 </div>
                 <ul className="list-disc list-outside pl-4 space-y-1 text-xs text-slate-700 dark:text-slate-300 print:text-black">
-                  <li>Built a commercial beverage distribution and inventory reconciliation platform tracking delivery truck stock vs empty crate returns.</li>
-                  <li>Implemented real-time batch reconciliation algorithms preventing inventory variance across warehouse dispatch cycles.</li>
+                  <li>Built route inventory workflows for dispatch, stock movement, returns, and variance reporting.</li>
+                  <li>The repository documents SQLite and PostgreSQL support; measured accuracy and business impact are not reported.</li>
                 </ul>
               </div>
 

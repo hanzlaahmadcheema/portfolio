@@ -43,17 +43,15 @@ Status: Available for high-impact contracts & systems engineering
 
 ENGINEERING PHILOSOPHY:
 =======================
-Full-Stack and Systems Developer focused on engineering resilient software platforms,
-deterministic background control planes, and production-grade AI pipelines. I specialize
+Full-Stack & Systems Software Engineer working on web platforms, Linux services,
+and AI workflows. My work includes
 in bridging low-level system environments with modern web architectures—delivering
 applications that remain stable under real operational pressure.
 
 My core discipline centers on building robust software from the ground up: architecting
-type-safe client surfaces in Next.js and React, writing long-running headless daemons
-and IPC bridges on Linux, and designing tamper-resistant relational database schemas.
-Whether resolving cash reconciliation discrepancies for physical commercial franchises
-or automating multi-stage LLM discovery workflows, I prioritize deterministic state,
-zero data loss, and sub-second responsiveness.
+type-safe client surfaces in Next.js and React, long-running Linux services and IPC bridges,
+and database-backed operational workflows. I focus on explicit state changes, clear
+reconciliation paths, and interfaces that surface exceptions for review.
 
 From bare-metal Linux VPS deployment, Docker containerization, and Nginx reverse proxies
 to edge-distributed databases and cloud pipelines, I own the complete engineering lifecycle
@@ -68,7 +66,7 @@ from schema design to production monitoring.`,
       content: `/**
  * @file engineer.config.ts
  * @author Hanzla Ahmad (Cheemæ)
- * @status PRODUCTION_ACTIVE
+ * @status PORTFOLIO_PROFILE
  */
 
 export const engineer = {
@@ -78,7 +76,7 @@ export const engineer = {
   status: "Available for high-impact contracts & systems engineering",
   
   stack: {
-    frontend: ["Next.js 15 (App Router)", "TypeScript", "React 19", "Tailwind CSS"],
+    frontend: ["Next.js (App Router)", "TypeScript", "React 19", "Tailwind CSS"],
     backend: ["Node.js", "Python", "REST APIs", "Express.js"],
     persistence: ["PostgreSQL", "SQLite (WAL)", "Prisma ORM", "Cloudflare D1"],
     infrastructure: ["Docker", "Linux CLI", "Ubuntu VPS", "Nginx", "Tailscale"],
@@ -93,8 +91,8 @@ export const engineer = {
     },
     {
       name: "Franchise Expense Management System",
-      type: "Production Operational Ledger Platform",
-      deployment: "Active at Jazz Franchise 7301 for daily reconciliations"
+      type: "Franchise Operations and Expense Workflow",
+      deployment: "Operational workflow documented in the public project repository"
     },
     {
       name: "ReqForge",
@@ -104,7 +102,7 @@ export const engineer = {
     {
       name: "Pepsi Stock Balance Portal",
       type: "Route Distribution & Crate Reconciliation",
-      stack: "Next.js 15 + Prisma ORM + SQLite"
+      stack: "Next.js + Prisma ORM + SQLite / PostgreSQL"
     }
   ],
 
@@ -130,14 +128,14 @@ export const engineer = {
 ----------------------------------------------
 • Target Titles: Senior Full-Stack Engineer, Linux Systems Engineer, Founding Engineer
 • Work Formats: Remote (Worldwide), Hybrid (Lahore), Relocation Considered
-• Production Track Record: 4+ Years Experience • 10 Production Systems • 30+ Public Repositories
-• Core Disciplines: Next.js 15, TypeScript, React 19, Node.js, Python, Linux Daemons (systemd), PostgreSQL, SQLite WAL, Docker, Gemini AI Pipelines.
+• Portfolio: Web platforms, Linux services, AI workflows, and operational data systems
+• Core Disciplines: Next.js, TypeScript, React, Node.js, Python, Linux services, PostgreSQL, SQLite, Docker, and AI workflows.
 
 2. FOR FOUNDERS & CLIENTS (PROJECT SCOPE):
 ------------------------------------------
 • Focus Areas: Turn-key Web Platforms, Headless Linux Services, Commercial POS & Ledgers, AI Agents & PRD Synthesis Engines.
-• Standards: Multi-stage Docker, Zero-Downtime Systemd Supervision, WAL-mode persistence, sub-50ms execution.
-• Availability: Immediate engagement for high-impact contracts & founding roles.
+• Engineering approach: Explicit process lifecycles, persistent state, typed interfaces, and reviewable handoffs.
+• Availability: Contact by email, LinkedIn, or WhatsApp to discuss availability.
 
 DIRECT CONTACT CHANNELS:
 • WhatsApp: https://wa.me/923266900001 (Phone: +92 326 6900001)
@@ -152,10 +150,10 @@ DIRECT CONTACT CHANNELS:
       permissions: "-rw-r--r--",
       modified: "Oct 28 18:48",
       content: `[BINARY PDF FILE]
-Hanzla Ahmad — Official ATS Resume (2 Pages, Tagged PDF v1.4)
+Hanzla Ahmad — Resume PDF
 Download URL: /resume.pdf
 View URL: /resume
-Format: Adobe PDF, 100% ATS Verified`,
+Format: Adobe PDF`,
     },
     "resume.txt": {
       name: "resume.txt",
@@ -173,7 +171,7 @@ Portfolio: https://hanzlaahmad.com | LinkedIn: https://linkedin.com/in/hanzlaahm
 [Download DOCX]:  https://hanzlaahmad.com/resume.docx
 
 PROFESSIONAL SUMMARY:
-Results-driven Full-Stack & Systems Software Engineer with 4+ years of hands-on experience building production web platforms, deterministic Linux background daemons, and Generative AI agent systems.
+Full-Stack & Systems Software Engineer building web platforms, Linux background services, and AI workflows.
 
 EXPERIENCE:
 - HA Entertainment — Founder & Lead Systems Engineer (Jun 2020 – Present)
@@ -224,11 +222,11 @@ alias cls="clear"`,
           modified: "Oct 25 13:00",
           content: `DOMAIN 01: Full-Stack & Modern Web Architecture
 ----------------------------------------------
-• Next.js 15 App Router & React 19 Server Components (RSC)
+• Next.js App Router & React Server Components (RSC)
 • Type-safe Server Actions & end-to-end data validation
 • Responsive, high-contrast interfaces with Tailwind CSS v4
 • Micro-motion interactions with Framer Motion & CSS variables
-• Sub-second Time-to-First-Byte (TTFB) & 95+ Lighthouse ratings`,
+• Performance should be measured against the requirements of each deployment`,
         },
         "02_linux_daemons.txt": {
           name: "02_linux_daemons.txt",
@@ -325,16 +323,15 @@ alias cls="clear"`,
               permissions: "-rw-r--r--",
               modified: "Oct 25 14:00",
               content: `# WA-Agent — Deterministic WhatsApp Control Plane
-Runtime: 24/7 Headless Linux Daemon
+Runtime: Headless Linux service
 Database: SQLite WAL Mode
-Performance: Sub-50ms execution latency
 
 ARCHITECTURAL OVERVIEW:
 Headless background terminal supervisor and deterministic remote control plane operating over WhatsApp.
 Features stateful command parsing, auto-reconnect backoff, and tamper-resistant local logging.
 
 Key Highlights:
-• Zero UI dependency: runs as a persistent systemd service
+• Runs as a headless service
 • SQLite WAL mode ensures crash resilience and concurrent lock-free reads
 • End-to-end command encryption and authorized sender filtering
 • GitHub: https://github.com/hanzlaahmadcheema/WA-Agent`,
@@ -346,10 +343,8 @@ Key Highlights:
               permissions: "-rw-r--r--",
               modified: "Oct 25 14:00",
               content: `METRICS // WA-AGENT:
-• Latency: < 50ms command execution
-• Uptime: 99.95% on Ubuntu Linux VPS
-• Storage: SQLite WAL with zero write deadlocks
-• Memory footprint: ~38MB RSS`,
+No independently measured latency, uptime, or memory figures are published.
+Documented features: command routing, supervised jobs, SQLite WAL persistence, and session handling.`,
             },
             "stack.json": {
               name: "stack.json",
@@ -384,18 +379,16 @@ Key Highlights:
               permissions: "-rw-r--r--",
               modified: "Oct 25 14:00",
               content: `# Franchise Expense Management System
-Deployment: Live in Production at Jazz Franchise 7301 (Chichawatni)
-Auditing: 100% Dual-Shift Reconciliation
+Stack: React, Vite, TypeScript, Firebase Authentication, Cloud Firestore, Firebase Functions
 
 ARCHITECTURAL OVERVIEW:
-Production operational finance and multi-shift ledger platform active at Jazz Franchise 7301.
-Handles daily cash drawers, supplier disbursement auditing, role-based shift handover,
-and financial reporting with tamper-proof records.
+Operational expense system with workbook import, daily activity, expenses, commissions,
+cash balances, reports, and backup workflows.
 
 Key Highlights:
-• Prevents multi-shift register discrepancies with dual-signature verification
-• Role-based access control (Admin, Shift Manager, Cashier)
-• Real-time expense breakdown charts and PDF export for accounting audits
+• Role-aware daily records
+• Expense and cash balance reporting
+• Exportable backups
 • GitHub: https://github.com/hanzlaahmadcheema/franchise-expense-system`,
             },
             "repo.url": {
@@ -424,14 +417,13 @@ Key Highlights:
               modified: "Oct 25 14:00",
               content: `# ReqForge — AI Requirements Engineering Platform
 Live App: https://ha-reqforge.vercel.app/
-Impact: 75% Reduction in Client Discovery Time
 
 ARCHITECTURAL OVERVIEW:
 AI-assisted discovery engine converting unstructured client conversations and voice transcripts
 into rigorous IEEE 830 PRDs, architecture specifications, and sprint backlogs.
 
 Key Highlights:
-• Next.js 15 App Router with streaming server responses
+• Next.js App Router with structured requirements output
 • Gemini 2.0 API with structured schema extraction
 • Export to Markdown, PDF, and Linear/Jira compatible tickets
 • GitHub: https://github.com/hanzlaahmadcheema/ReqForge`,
@@ -470,12 +462,11 @@ Key Highlights:
               permissions: "-rw-r--r--",
               modified: "Oct 25 14:00",
               content: `# Pepsi Stock Balance — Distribution Route Portal
-Stack: Next.js 15, Prisma ORM, SQLite
-Coverage: 140+ Route SKUs & Daily Delivery Trucks
+Stack: Next.js, Prisma ORM, SQLite / PostgreSQL
 
 ARCHITECTURAL OVERVIEW:
 Local-first route inventory portal built to reconcile delivery vehicle morning load-outs
-against evening returns, bottle deposits, and warehouse dispatch sheets. Zero stock mismatch.
+against evening returns, bottle deposits, and warehouse dispatch sheets.
 GitHub: https://github.com/hanzlaahmadcheema/pepsi-stock-balance`,
             },
             "repo.url": {
@@ -591,7 +582,7 @@ GitHub: https://github.com/hanzlaahmadcheema/whatsapp-contact-exporter`,
               permissions: "-rw-r--r--",
               modified: "Oct 25 14:00",
               content: `# Twitter/X Context-Aware AI Auto-Reply Extension
-Browser extension leveraging LLMs for context-aware reply synthesis with zero hallucination.
+Browser extension for context-aware reply suggestions using LLMs.
 GitHub: https://github.com/hanzlaahmadcheema/X-Twitter-Auto-Reply-10x-Extension`,
             },
             "repo.url": {
@@ -715,7 +706,7 @@ LOCATION: Remote / Hybrid
 KEY CONTRIBUTIONS:
 • Administer clinical IT infrastructure and ensure strict HIPAA data compliance standards.
 • Automated server backup pipelines with encrypted off-site disaster recovery mirrors.
-• Maintained 99.98% infrastructure availability across local and cloud services.`,
+• Supported infrastructure availability, backups, and monitoring across local and cloud services.`,
         },
         "ajwa-mart.txt": {
           name: "ajwa-mart.txt",
@@ -731,7 +722,7 @@ LOCATION: Chichawatni, Pakistan
 KEY CONTRIBUTIONS:
 • Managed high-volume dual-shift POS operations and automated inventory reconciliation.
 • Engineered daily cash balance scripts eliminating end-of-day register discrepancies.
-• Configured network thermal printers and barcode scanners for zero-downtime sales desks.`,
+• Configured network thermal printers and barcode scanners for point-of-sale operations.`,
         },
         "it-beam.txt": {
           name: "it-beam.txt",
@@ -1110,7 +1101,7 @@ export function TerminalModal({ isOpen, onClose }: TerminalModalProps) {
         outputNode = (
           <div className="space-y-2 py-1 font-mono text-xs">
             <div className="text-slate-500 border-b border-slate-200 dark:border-slate-800 pb-1 flex items-center justify-between">
-              <span className="text-sky-700 dark:text-cyan-400 font-bold">~/projects (10 Flagships + 30+ Public Repositories)</span>
+              <span className="text-sky-700 dark:text-cyan-400 font-bold">~/projects (Featured Work & Public Repositories)</span>
               <span className="text-[10px] text-slate-400 dark:text-slate-500">click name to inspect</span>
             </div>
 
@@ -1198,12 +1189,12 @@ export function TerminalModal({ isOpen, onClose }: TerminalModalProps) {
             <div className="text-emerald-600 dark:text-emerald-400 font-bold flex items-center justify-between">
               <span className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                Official ATS-Verified Resume (100% Parser Compliant)
+                ATS-Friendly Resume • Single-Column Format
               </span>
               <span className="text-[10px] text-slate-500">v2026.10</span>
             </div>
             <p className="text-slate-600 dark:text-slate-400">
-              Validated against Workday, Taleo, Greenhouse, Lever &amp; iCIMS parsing engines. Single-column linear stream, zero layout traps, 2 pages.
+              The resume is presented in a single-column format. Compatibility with individual hiring systems has not been independently verified.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1 font-semibold">
               <a
@@ -1321,8 +1312,8 @@ export function TerminalModal({ isOpen, onClose }: TerminalModalProps) {
                 <div className="text-[11px] text-slate-600 dark:text-slate-400 space-y-1">
                   <div><span className="font-semibold text-slate-800 dark:text-slate-200">Target Roles:</span> Senior Full-Stack Engineer, Linux Systems Engineer, Founding Engineer</div>
                   <div><span className="font-semibold text-slate-800 dark:text-slate-200">Work Formats:</span> Remote Worldwide • Hybrid (Lahore) • Relocation Considered</div>
-                  <div><span className="font-semibold text-slate-800 dark:text-slate-200">Experience:</span> 4+ Years Production • 10 Systems • 30+ Repos</div>
-                  <div><span className="font-semibold text-slate-800 dark:text-slate-200">Disciplines:</span> Next.js 15, TypeScript, Node.js, Linux Daemons, PostgreSQL, Docker, AI Pipelines</div>
+                  <div><span className="font-semibold text-slate-800 dark:text-slate-200">Focus:</span> Web platforms, Linux services, AI workflows, and operational data systems</div>
+                  <div><span className="font-semibold text-slate-800 dark:text-slate-200">Disciplines:</span> Next.js, TypeScript, Node.js, Linux, PostgreSQL, SQLite, Docker, AI workflows</div>
                 </div>
                 <div className="pt-1 flex items-center gap-2">
                   <a
@@ -1349,7 +1340,7 @@ export function TerminalModal({ isOpen, onClose }: TerminalModalProps) {
                 </div>
                 <div className="text-[11px] text-slate-600 dark:text-slate-400 space-y-1">
                   <div><span className="font-semibold text-slate-800 dark:text-slate-200">Scope:</span> Custom Web Platforms, Linux Daemons, Dual-Shift Ledgers, LLM/RAG Agents</div>
-                  <div><span className="font-semibold text-slate-800 dark:text-slate-200">Standards:</span> Multi-stage Docker, Zero-Downtime systemd, WAL storage, Sub-50ms execution</div>
+                  <div><span className="font-semibold text-slate-800 dark:text-slate-200">Approach:</span> Explicit process lifecycles, persistent state, and reviewable operational workflows</div>
                   <div><span className="font-semibold text-slate-800 dark:text-slate-200">Availability:</span> Immediate contract kickoff • Direct founder-to-engineer communication</div>
                 </div>
                 <div className="pt-1 flex items-center gap-2">
@@ -1435,7 +1426,7 @@ export function TerminalModal({ isOpen, onClose }: TerminalModalProps) {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
               <div className="p-2 rounded bg-slate-100/90 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300">
-                <span className="text-sky-700 dark:text-cyan-300 font-bold">1. Web Architecture:</span> Next.js 15, React 19, TypeScript, Tailwind CSS
+                <span className="text-sky-700 dark:text-cyan-300 font-bold">1. Web Architecture:</span> Next.js, React, TypeScript, Tailwind CSS
               </div>
               <div className="p-2 rounded bg-slate-100/90 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300">
                 <span className="text-sky-700 dark:text-cyan-300 font-bold">2. Linux Daemons:</span> Systemd, Headless services, Unix sockets, Bash

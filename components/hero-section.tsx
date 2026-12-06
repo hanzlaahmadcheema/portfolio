@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { Github, Linkedin } from "@/components/icons";
 import { DATA } from "@/data/resume";
+import { ARCHIVE_PROJECTS } from "@/data/archive";
 import { useOptionalTerminal } from "@/components/terminal-context";
 
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
@@ -122,11 +123,11 @@ export function HeroSection({ onOpenTerminal }: HeroSectionProps) {
       <div className="mt-6 p-3 sm:p-4 rounded-xl bg-slate-100/70 dark:bg-[#0A0F1D]/80 border border-slate-200 dark:border-slate-800/90 grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 text-xs font-mono">
         <div className="space-y-0.5">
           <span className="text-[10px] text-slate-500 uppercase tracking-wider block">Experience</span>
-          <span className="text-slate-800 dark:text-slate-200 font-bold">4+ Years Prod</span>
+          <span className="text-slate-800 dark:text-slate-200 font-bold">Engineering since 2020</span>
         </div>
         <div className="space-y-0.5">
           <span className="text-[10px] text-slate-500 uppercase tracking-wider block">Track Record</span>
-          <span className="text-slate-800 dark:text-slate-200 font-bold">10 Systems • 50+ Repos</span>
+          <span className="text-slate-800 dark:text-slate-200 font-bold">{DATA.projects.length} Featured • {ARCHIVE_PROJECTS.length} Repos</span>
         </div>
         <div className="space-y-0.5">
           <span className="text-[10px] text-slate-500 uppercase tracking-wider block">Core Disciplines</span>
@@ -209,8 +210,8 @@ export function HeroSection({ onOpenTerminal }: HeroSectionProps) {
             href={DATA.contact.social.GitHub.url}
             target="_blank"
             rel="noopener noreferrer"
-            title="GitHub Profile (30+ Repos)"
-            aria-label="GitHub Profile (30+ Repositories)"
+            title={`GitHub Profile (${ARCHIVE_PROJECTS.length} Repositories)`}
+            aria-label={`GitHub Profile (${ARCHIVE_PROJECTS.length} Repositories)`}
             className="p-2.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-white transition-colors"
           >
             <Github className="w-4 h-4" />

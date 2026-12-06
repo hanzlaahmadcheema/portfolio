@@ -1,8 +1,9 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { useForm, ValidationError } from "@formspree/react";
-import { Send, CheckCircle2, AlertCircle, Loader2, RefreshCw, Sparkles, MessageSquare } from "lucide-react";
+import { track } from "@vercel/analytics";
+import { Send, CheckCircle2, AlertCircle, Loader2, RefreshCw } from "lucide-react";
 
 const INQUIRY_TYPES = [
   { id: "full_time", label: "Full-Time Role", badge: "Recruiters & HR" },
@@ -14,6 +15,21 @@ const INQUIRY_TYPES = [
 export function ContactForm() {
   const [state, handleSubmit, reset] = useForm("mzeednql");
   const [selectedType, setSelectedType] = useState("Full-Time Role");
+  const conversionReported = useRef(false);
+
+  useEffect(() => {
+    if (!state.succeeded) {
+      conversionReported.current = false;
+      return;
+    }
+    if (conversionReported.current) return;
+
+    conversionReported.current = true;
+    track("contact_form_success", {
+      audience: selectedType === "Full-Time Role" ? "recruiter" : "client",
+      inquiryType: selectedType,
+    });
+  }, [selectedType, state.succeeded]);
 
   if (state.succeeded) {
     return (

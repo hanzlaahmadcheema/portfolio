@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { DATA } from "@/data/resume";
+import { ConversionAnchor } from "@/components/conversion-anchor";
 import {
   CheckCircle2,
   ExternalLink,
@@ -80,7 +81,7 @@ export function HiringSection() {
               <div className="flex items-start gap-2 text-slate-700 dark:text-slate-300">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
                 <span>
-                  <strong>Track Record:</strong> 4+ years commercial experience, 10 platforms, 50+ public repos.
+                  <strong>Work:</strong> Review documented projects and architecture in the case studies and public repositories.
                 </span>
               </div>
               <div className="flex items-start gap-2 text-slate-700 dark:text-slate-300">
@@ -102,34 +103,37 @@ export function HiringSection() {
               <span>View &amp; Download ATS Resume (PDF / DOCX)</span>
             </Link>
 
-            <a
+            <ConversionAnchor
               href={whatsappUrl}
+              conversion={{ audience: "recruiter", channel: "whatsapp", placement: "hiring" }}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 w-full h-10 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold shadow-sm transition-all hover:scale-[1.01] whitespace-nowrap"
             >
               <WhatsAppIcon className="w-4 h-4 shrink-0" />
               <span className="truncate">Connect on WhatsApp (+92 326 6900001)</span>
-            </a>
+            </ConversionAnchor>
 
             <div className="grid grid-cols-2 gap-2">
-              <a
+              <ConversionAnchor
                 href={`mailto:${DATA.contact.email}?subject=Job%20Opportunity%20-%20Hanzla%20Ahmad&body=Hi%20Hanzla,%0A%0AWe%20reviewed%20your%20portfolio%20and%20would%20like%20to%20discuss%20an%20engineering%20role%20with%20our%20team.`}
+                conversion={{ audience: "recruiter", channel: "email", placement: "hiring" }}
                 className="flex items-center justify-center gap-1.5 h-10 px-3 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-900 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 transition-colors whitespace-nowrap font-medium"
               >
                 <Mail className="w-3.5 h-3.5 shrink-0 text-sky-600 dark:text-cyan-400" />
                 <span className="truncate">Email Job Brief</span>
-              </a>
+              </ConversionAnchor>
 
-              <a
+              <ConversionAnchor
                 href={DATA.contact.social.LinkedIn.url}
+                conversion={{ audience: "recruiter", channel: "linkedin", placement: "hiring" }}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-1.5 h-10 px-3 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-900 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 transition-colors whitespace-nowrap font-medium"
               >
                 <ExternalLink className="w-3.5 h-3.5 shrink-0 text-sky-600 dark:text-cyan-400" />
                 <span className="truncate">LinkedIn InMail</span>
-              </a>
+              </ConversionAnchor>
             </div>
           </div>
         </div>
@@ -169,7 +173,7 @@ export function HiringSection() {
               <div className="flex items-start gap-2 text-slate-700 dark:text-slate-300">
                 <CheckCircle2 className="w-4 h-4 text-cyan-600 dark:text-cyan-400 shrink-0 mt-0.5" />
                 <span>
-                  <strong>Headless Daemons & IPC:</strong> 24/7 background process supervisors, Unix socket IPC, WhatsApp bots.
+                  <strong>Headless Daemons & IPC:</strong> Background services, Unix socket IPC, and messaging integrations.
                 </span>
               </div>
               <div className="flex items-start gap-2 text-slate-700 dark:text-slate-300">
@@ -189,24 +193,26 @@ export function HiringSection() {
 
           {/* Action CTAs for Project Clients */}
           <div className="mt-auto pt-6 border-t border-slate-200 dark:border-slate-800 space-y-2.5 font-mono text-xs">
-            <a
+            <ConversionAnchor
               href={`https://wa.me/923266900001?text=Hi%20Hanzla,%20I%20have%20a%20project%20in%20mind%20and%20would%20like%20to%20discuss%20scope,%20timeline,%20and%20pricing.`}
+              conversion={{ audience: "client", channel: "whatsapp", placement: "hiring" }}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 w-full h-11 px-4 rounded-xl bg-sky-600 hover:bg-sky-500 dark:bg-cyan-600 dark:hover:bg-cyan-500 text-white font-bold shadow-md shadow-sky-600/20 dark:shadow-cyan-950/30 transition-all hover:scale-[1.01] whitespace-nowrap"
             >
               <WhatsAppIcon className="w-4 h-4 shrink-0" />
               <span className="truncate">Discuss Project on WhatsApp</span>
-            </a>
+            </ConversionAnchor>
 
             <div className="grid grid-cols-2 gap-2">
-              <a
+              <ConversionAnchor
                 href={`mailto:${DATA.contact.email}?subject=Project%20Inquiry%20-%20Hanzla%20Ahmad&body=Hi%20Hanzla,%0A%0AWe%20are%20looking%20to%20build%20a%20project%20and%20would%20like%20to%20discuss%20specifications%20and%20turnaround.`}
+                conversion={{ audience: "client", channel: "email", placement: "hiring" }}
                 className="flex items-center justify-center gap-1.5 h-10 px-3 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-900 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 transition-colors whitespace-nowrap font-medium"
               >
                 <Mail className="w-3.5 h-3.5 shrink-0 text-sky-600 dark:text-cyan-400" />
                 <span className="truncate">Email Project</span>
-              </a>
+              </ConversionAnchor>
 
               <a
                 href="#projects"

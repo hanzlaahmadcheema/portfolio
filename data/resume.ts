@@ -11,7 +11,7 @@ export interface Project {
     type: string;
     href: string;
   }[];
-  metrics?: string;
+  proofPoints?: string[];
   architecture?: {
     summary: string;
     tradeoffs: string;
@@ -85,10 +85,10 @@ export const DATA: ResumeData = {
   timezone: "Asia/Karachi",
   headline: "Full-Stack & Systems Software Engineer",
 
-  // Expansive Overview (Zero project names mentioned)
+  // Shared positioning used by the site, resume, and machine-readable profile.
   overview: [
-    "Full-Stack and Systems Developer focused on engineering resilient software platforms, deterministic background control planes, and production-grade AI pipelines. I specialize in bridging low-level system environments with modern web architectures—delivering applications that remain stable under real operational pressure.",
-    "My core discipline centers on building robust software from the ground up: architecting type-safe client surfaces in Next.js and React, writing long-running headless daemons and IPC bridges on Linux, and designing tamper-resistant relational database schemas. Whether resolving cash reconciliation discrepancies for physical commercial franchises or automating multi-stage LLM discovery workflows, I prioritize deterministic state, zero data loss, and sub-second responsiveness.",
+    "I build web platforms, deterministic background services, and AI workflows for teams that need reliable software in daily operations. My work connects modern application interfaces with Linux services, explicit data models, and production deployment practices.",
+    "My work includes type-safe client surfaces in Next.js and React, long-running Linux services and IPC bridges, and database-backed operational workflows. I focus on explicit state changes, clear reconciliation paths, and interfaces that surface exceptions for review.",
     "From bare-metal Linux VPS deployment, Docker containerization, and Nginx reverse proxies to edge-distributed databases and cloud pipelines, I own the complete engineering lifecycle from schema design to production monitoring."
   ],
 
@@ -97,7 +97,7 @@ export const DATA: ResumeData = {
 
   skills: [
     "TypeScript",
-    "Next.js 15",
+    "Next.js",
     "React 19",
     "Python",
     "Node.js",
@@ -123,13 +123,13 @@ export const DATA: ResumeData = {
       index: "01",
       title: "Full-Stack & Modern Web Architecture",
       description:
-        "Architecting modern Next.js 15 App Router platforms, React 19 surfaces, type-safe Server Actions, and responsive interfaces with extreme performance.",
+        "Architecting modern Next.js App Router platforms, React surfaces, type-safe Server Actions, and responsive interfaces.",
       deliverables: [
         "React Server Components (RSC) & Streaming SSR",
         "Type-safe end-to-end data fetching & validations",
         "Responsive, accessible design with Tailwind CSS & micro-motion",
       ],
-      tags: ["Next.js 15", "TypeScript", "React 19", "Tailwind CSS"],
+      tags: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
     },
     {
       index: "02",
@@ -160,7 +160,7 @@ export const DATA: ResumeData = {
       index: "04",
       title: "Data Persistence & Relational Schemas",
       description:
-        "Designing normalized relational models, transactional ledgers, local-first SQLite architectures, and zero-downtime database migrations.",
+        "Designing normalized relational models, transactional ledgers, local-first SQLite architectures, and database migration workflows.",
       deliverables: [
         "PostgreSQL & Prisma ORM schema modeling and migrations",
         "High-performance SQLite with Write-Ahead Logging (WAL)",
@@ -254,7 +254,7 @@ export const DATA: ResumeData = {
       start: "Jul 2021",
       end: "Present",
       description:
-        "Engineered remote Point-of-Sale (POS) synchronization and stock inventory tracking across 140+ retail units. Built custom Shopify theme sections and automated daily sales reconciliation reports.",
+        "Engineered remote Point-of-Sale (POS) synchronization and stock inventory tracking. Built custom Shopify theme sections and automated daily sales reconciliation reports.",
     },
     {
       company: "IT Beam",
@@ -395,12 +395,12 @@ export const DATA: ResumeData = {
           icon: "github",
         },
       ],
-      metrics: "24/7 Headless Linux Daemon • SQLite WAL • Sub-50ms Execution",
+      proofPoints: ["Deterministic command routing", "SQLite WAL persistence", "Supervised CLI jobs"],
       architecture: {
         summary:
           "Bridges authenticated WhatsApp Web sessions to a supervised Node.js terminal runner with strict input sandboxing, command whitelisting, and stateful WAL SQLite logging.",
         tradeoffs:
-          "Chose SQLite WAL over external DBMS to ensure zero-network local dependency and guaranteed transactional recovery across process restarts.",
+          "SQLite WAL keeps persistence local to the service; transactions and process supervision support restart recovery.",
         stackChoice:
           "TypeScript on Node.js ensures type safety across terminal process spawns and incoming payload deserialization.",
       },
@@ -412,8 +412,8 @@ export const DATA: ResumeData = {
       dates: "2026",
       active: true,
       description:
-        "Production operational finance and multi-shift ledger platform active at Jazz Franchise 7301 for daily cash reconciliations and supplier audit trails.",
-      technologies: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Tailwind CSS"],
+        "Firestore-backed franchise operations system replacing monthly workbook workflows with daily records, expense tracking, reports, and exportable backups.",
+      technologies: ["Vite", "React", "TypeScript", "Firebase Auth", "Cloud Firestore", "Tailwind CSS"],
       links: [
         {
           type: "Source Code",
@@ -421,14 +421,14 @@ export const DATA: ResumeData = {
           icon: "github",
         },
       ],
-      metrics: "Live at Jazz Franchise 7301 • Daily Reconciliations • 100% Auditability",
+      proofPoints: ["Workbook import workflow", "Role-aware daily records", "Reports and exportable backups"],
       architecture: {
         summary:
-          "Custom double-entry bookkeeping ledger tailored to telecom franchise workflows, supporting shift changeovers, verified manager sign-offs, and automated balance sheets.",
+          "Firestore-backed franchise ledger for daily activity, expenses, commissions, cash balances, reports, and backup exports.",
         tradeoffs:
-          "Enforced strict server-side audit logs with immutable timestamps over client calculations to eliminate cash handover discrepancies.",
+          "Preserved the existing monthly workbook workflow while adding role-based access, daily records, and an import-and-review path.",
         stackChoice:
-          "React with Tailwind CSS enables rapid cashier input on touchscreen terminals, while PostgreSQL ensures relational integrity across financial ledgers.",
+          "React and Vite provide the operator interface; Firebase Authentication and Cloud Firestore provide authorized access and shared persistence.",
       },
     },
     {
@@ -438,8 +438,8 @@ export const DATA: ResumeData = {
       dates: "2026",
       active: true,
       description:
-        "AI-assisted discovery engine converting unstructured client conversations and voice memos into formal PRDs, architecture specifications, and backlog tasks.",
-      technologies: ["Next.js 15", "TypeScript", "Gemini 2.0 API", "Tailwind CSS", "Vercel"],
+        "Repository-listed AI requirements engineering platform. The public README does not currently document enough implementation detail to verify architecture or outcomes.",
+      technologies: ["Next.js", "TypeScript", "Gemini API", "Tailwind CSS", "Vercel"],
       links: [
         {
           type: "Live App",
@@ -452,14 +452,14 @@ export const DATA: ResumeData = {
           icon: "github",
         },
       ],
-      metrics: "75% Reduction in Client Discovery Time • Production Vercel Deployment",
+      proofPoints: ["AI requirements engineering platform", "Repository README provides limited implementation detail"],
       architecture: {
         summary:
-          "Multi-stage LLM pipeline that extracts functional requirements, user personas, boundary constraints, and generates standardized markdown specifications ready for engineering sprint kickoff.",
+          "The public repository describes an AI requirements engineering platform. Its README does not provide enough implementation detail to verify the internal pipeline or production behavior.",
         tradeoffs:
-          "Employed streaming structured outputs to eliminate latency perception during complex specification generation.",
+          "Available evidence is limited to the public repository description; implementation tradeoffs need project-owner confirmation.",
         stackChoice:
-          "Next.js 15 App Router Server Actions directly invoke LLM APIs, preventing client token leakage while keeping rendering server-side.",
+          "The public repository does not establish a specific server/client boundary or model-call architecture.",
       },
     },
     {
@@ -469,8 +469,8 @@ export const DATA: ResumeData = {
       dates: "2026",
       active: true,
       description:
-        "Local-first route inventory portal built with Next.js 15, Prisma ORM, and SQLite to reconcile delivery vehicle inventory against warehouse dispatch sheets.",
-      technologies: ["Next.js 15", "TypeScript", "Prisma ORM", "SQLite", "Tailwind CSS"],
+        "Route inventory portal built with Next.js and Prisma to reconcile vehicle stock movements and returns against warehouse dispatch records.",
+      technologies: ["Next.js", "TypeScript", "Prisma ORM", "SQLite", "PostgreSQL", "Tailwind CSS"],
       links: [
         {
           type: "Source Code",
@@ -478,14 +478,14 @@ export const DATA: ResumeData = {
           icon: "github",
         },
       ],
-      metrics: "140+ Route SKUs Tracked • Prisma Type-Safe Schema • Zero Stock Mismatch",
+      proofPoints: ["Route dispatch and return tracking", "SQLite and PostgreSQL support", "Inventory variance reporting"],
       architecture: {
         summary:
-          "Streamlines route dispatching by tracking loaded crates, real-time field drop deductions, and returned empty bottles with immediate net balance validation.",
+          "The project README describes route stock balancing, delivery movements, returns, and inventory variance reporting.",
         tradeoffs:
-          "Used SQLite with Prisma ORM to allow offline field functionality on driver tablets with instant sync when network reconnects.",
+          "The project documents SQLite and PostgreSQL support. The deployment and synchronization model is not specified in the available README.",
         stackChoice:
-          "Prisma ORM provides compile-time guarantee that crate count arithmetic matches across loading, delivery, and return cycles.",
+          "Prisma is used with SQLite and PostgreSQL; further stack rationale is not documented in the available README.",
       },
     },
     {
@@ -504,14 +504,14 @@ export const DATA: ResumeData = {
           icon: "github",
         },
       ],
-      metrics: "Autonomous Agent Tooling • Strict Approval Gates • Release Automation",
+      proofPoints: ["Repository verification workflow", "Human approval gates", "Release automation"],
       architecture: {
         summary:
           "Implements evidence-based audit trees, issue parsing, and automated metadata reconciliation for repository verification workflows.",
         tradeoffs:
           "Enforced human-in-the-loop approval gates before commit dispatches to prevent unintended mutations.",
         stackChoice:
-          "Python typing system guarantees deterministic tool calling across AI agent frameworks.",
+          "Python types make tool inputs and outputs explicit across the verification workflow.",
       },
     },
     {
@@ -530,7 +530,7 @@ export const DATA: ResumeData = {
           icon: "github",
         },
       ],
-      metrics: "<25MB Memory Footprint • Unix Domain Socket IPC • Zero Browser Overhead",
+      proofPoints: ["Headless WebSocket client", "Unix domain socket IPC", "Desktop status integrations"],
       architecture: {
         summary:
           "Direct WebSocket client maintaining end-to-end encryption without headless browsers, exposing a fast JSON Unix socket polled by Waybar and QuickShell desktop widgets.",
@@ -556,14 +556,14 @@ export const DATA: ResumeData = {
           icon: "github",
         },
       ],
-      metrics: "Cross-Platform Binaries (Linux/macOS/Windows) • 100% Unit Test Pass Rate",
+      proofPoints: ["Linux, macOS, and Windows binaries", "CSV and VCF export", "Automated packaging workflow"],
       architecture: {
         summary:
           "Parses raw session sync dumps, validates E.164 phone numbers, de-duplicates records, and compiles single-file executables via automated multi-architecture CI/CD pipelines.",
         tradeoffs:
-          "Bundling runtime into standalone binaries increased artifact size (~40MB) but eliminated Node.js installation prerequisites for end users.",
+          "Standalone builds reduce runtime setup requirements for end users; the repository does not publish artifact-size measurements.",
         stackChoice:
-          "Vitest provides sub-second test execution for edge-case contact deduplication rules.",
+          "Vitest covers contact parsing and deduplication behavior.",
       },
     },
     {
@@ -582,14 +582,14 @@ export const DATA: ResumeData = {
           icon: "github",
         },
       ],
-      metrics: "Manifest V3 Compliant • Sub-800ms Synthesis • Content Script Automation",
+      proofPoints: ["Manifest V3 extension", "Context-aware reply suggestions", "Content-script automation"],
       architecture: {
         summary:
           "Injects non-invasive overlay buttons into Twitter's DOM, extracts tweet ancestry, and streams contextual reply candidates directly into the composer.",
         tradeoffs:
           "Used client-side DOM parsing to bypass rate-limited public APIs while maintaining user authorization.",
         stackChoice:
-          "Lightweight vanilla JavaScript content script ensures sub-5ms DOM insertion with zero page performance penalty.",
+          "A vanilla JavaScript content script adds the reply controls to the page; no page-performance measurements are published.",
       },
     },
     {
@@ -608,12 +608,12 @@ export const DATA: ResumeData = {
           icon: "github",
         },
       ],
-      metrics: "Real-Time Host OSHI Monitoring • 5 Scheduling Algorithms • Memory Paging Visualizer",
+      proofPoints: ["Host monitoring with OSHI", "CPU scheduling and paging simulations", "Memory visualization"],
       architecture: {
         summary:
           "Simulates kernel-level process management with discrete event timing, memory frame allocation tables, and visual concurrency synchronization graphs.",
         tradeoffs:
-          "Used JavaFX desktop rendering over web canvas to handle 60fps concurrent algorithm step execution with zero GC pauses.",
+          "JavaFX provides a desktop interface for the scheduling, paging, and synchronization simulations.",
         stackChoice:
           "Java thread primitives accurately demonstrate race conditions and semaphore locking mechanisms.",
       },
@@ -634,12 +634,12 @@ export const DATA: ResumeData = {
           icon: "github",
         },
       ],
-      metrics: "Low Resource Footprint • System Tray Hooks • Real-Time Power Telemetry",
+      proofPoints: ["System tray controls", "Battery alerts", "Power telemetry"],
       architecture: {
         summary:
           "Background event loop reading ACPI power states and battery percentages, executing configurable alert thresholds to prevent battery degradation.",
         tradeoffs:
-          "Qt event loops selected over simple polling to guarantee immediate state reaction with negligible CPU utilization.",
+          "Qt event handling drives the tray interface and notification behavior; CPU-use measurements are not published.",
         stackChoice:
           "PySide6 provides native desktop system tray styling and responsive alert sound integration.",
       },

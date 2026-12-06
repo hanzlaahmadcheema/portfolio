@@ -58,9 +58,13 @@ export default function PrivacyPage() {
             3. Server Logs &amp; Performance Telemetry
           </h2>
           <p>
-            Standard hosting infrastructure may temporarily process aggregate request metadata
-            (such as HTTP status codes, user-agent headers, and anonymized traffic metrics) to
-            ensure site reliability, security, and Core Web Vitals performance.
+            Standard hosting infrastructure may temporarily process request metadata for
+            reliability and security. Vercel Web Analytics and Speed Insights are enabled for
+            the project and integrated in the site code. After this version is deployed, Web
+            Analytics can collect page views and limited interaction events: contact channel and
+            audience, successful inquiry category, and resume file format. These events do not
+            include names, email addresses, message contents, or job descriptions. Speed Insights
+            collects performance measurements, including Core Web Vitals, from site visits.
           </p>
 
           <h2 className="text-xl font-semibold text-slate-900 dark:text-slate-100">

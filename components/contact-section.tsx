@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import { Github, Linkedin } from "@/components/icons";
 import { ContactForm } from "@/components/contact-form";
+import { ConversionAnchor } from "@/components/conversion-anchor";
 
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (
@@ -46,7 +47,7 @@ export function ContactSection() {
           Ready to Build or Hire? Let&apos;s Talk
         </h2>
         <p className="text-sm text-slate-600 dark:text-slate-400 font-sans leading-relaxed">
-          Open for full-time engineering appointments, high-impact consulting contracts, and turnkey software platform builds. Direct reachability guaranteed.
+          Open to full-time engineering roles, consulting contracts, and software platform builds. Reach me by email or WhatsApp.
         </p>
       </div>
 
@@ -90,15 +91,16 @@ export function ContactSection() {
           </div>
 
           <div className="flex flex-col sm:flex-row items-center gap-3 pt-2 border-t border-emerald-500/20">
-            <a
+            <ConversionAnchor
               href={DATA.contact.whatsappUrl}
+              conversion={{ audience: "client", channel: "whatsapp", placement: "contact" }}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 w-full sm:flex-1 py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-mono font-bold shadow-md shadow-emerald-950/20 transition-all hover:scale-[1.01]"
             >
               <WhatsAppIcon className="w-4 h-4" />
               <span>Start WhatsApp Chat ({DATA.contact.tel})</span>
-            </a>
+            </ConversionAnchor>
 
             <button
               onClick={copyPhone}
@@ -164,13 +166,14 @@ export function ContactSection() {
 
           {/* Action Row */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 font-mono text-xs">
-            <a
+            <ConversionAnchor
               href={`mailto:${DATA.contact.email}?subject=Engineering%20Inquiry%20-%20Hanzla%20Ahmad&body=Hi%20Hanzla,%0A%0AWe%20reviewed%20your%20portfolio%20and%20would%20like%20to%20discuss%20an%20opportunity%20/%20project.`}
+              conversion={{ audience: "client", channel: "email", placement: "contact" }}
               className="flex items-center justify-center gap-2 p-3 font-bold rounded-xl bg-sky-600 hover:bg-sky-500 dark:bg-cyan-600 dark:hover:bg-cyan-500 text-white shadow-md shadow-sky-600/20 dark:shadow-cyan-950/30 transition-colors"
             >
               <Mail className="w-3.5 h-3.5" />
               <span>Send Direct Email</span>
-            </a>
+            </ConversionAnchor>
 
             <a
               href={DATA.contact.social.LinkedIn.url}

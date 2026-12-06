@@ -363,7 +363,7 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
     "url": "https://github.com/hanzlaahmadcheema/local-voice-studio",
     "isPublic": true,
     "language": "Python",
-    "description": "100% local, air-gapped speech-to-text recording, transcription, and multi-format export workstation",
+    "description": "Offline-capable speech-to-text recording, transcription, and multi-format export workstation",
     "topics": [
       "air-gapped",
       "audio-recorder",

@@ -3,6 +3,8 @@
 import React, { useState, useMemo } from "react";
 import Link from "next/link";
 import { ARCHIVE_PROJECTS } from "@/data/archive";
+import { DATA } from "@/data/resume";
+import { slugify } from "@/lib/content";
 import { ArrowLeft, Search, ExternalLink, Code2 } from "lucide-react";
 import { Github } from "@/components/icons";
 import { FloatingDock } from "@/components/floating-dock";
@@ -67,6 +69,10 @@ export default function ProjectsArchivePage() {
         return "bg-slate-400";
     }
   };
+
+  const featuredByRepository = new Map(
+    DATA.projects.flatMap((project) => project.links.map((link) => [link.href, project.title] as const)),
+  );
 
   return (
     <main className="relative min-h-screen bg-slate-50 dark:bg-[#070A11] bg-grid-pattern selection:bg-cyan-500/20 selection:text-cyan-900 dark:selection:text-cyan-300 transition-colors duration-200">
@@ -192,6 +198,15 @@ export default function ProjectsArchivePage() {
                     </a>
                   </h2>
                 </div>
+
+                {featuredByRepository.has(project.url) && (
+                  <Link
+                    href={`/case-studies/${slugify(featuredByRepository.get(project.url) ?? "")}`}
+                    className="self-start sm:self-center text-[11px] font-mono text-sky-700 dark:text-cyan-300 hover:underline"
+                  >
+                    Read case study
+                  </Link>
+                )}
 
                 <div className="flex items-center gap-2 self-start sm:self-center text-xs font-mono text-slate-600 dark:text-slate-400">
                   <span className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">

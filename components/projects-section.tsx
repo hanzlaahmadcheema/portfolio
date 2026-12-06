@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { ProjectCard } from "./project-card";
 import { DATA } from "@/data/resume";
+import { ARCHIVE_PROJECTS } from "@/data/archive";
 import { ArrowRight, Archive } from "lucide-react";
 
 export function ProjectsSection() {
@@ -27,13 +28,13 @@ export function ProjectsSection() {
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-5">
         <div>
           <span className="text-xs font-mono font-bold text-sky-600 dark:text-cyan-400 tracking-wider">
-            02 // CURATED SYSTEMS & PRODUCTION WORK
+            02 // SELECTED ENGINEERING WORK
           </span>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white font-mono mt-1">
             Featured Systems & Portals ({DATA.projects.length})
           </h2>
           <p className="text-sm text-slate-600 dark:text-slate-400 mt-1 max-w-2xl font-sans">
-            Flagship operational platforms, headless background daemons, and autonomous AI engines running in production environments.
+            Selected systems across business operations, AI workflows, and Linux services. Case studies explain the architecture and link to the source projects.
           </p>
         </div>
 
@@ -104,7 +105,7 @@ export function ProjectsSection() {
             Looking for all public tools, daemons, and microservices?
           </h3>
           <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 max-w-xl font-sans">
-            Explore 50+ verified public repositories with instant search, programming language filtering, direct GitHub source links, and production deployment URLs.
+            Explore {ARCHIVE_PROJECTS.length} public repositories with search, language filters, and direct source links.
           </p>
         </div>
 
@@ -112,7 +113,7 @@ export function ProjectsSection() {
           href="/projects"
           className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-sky-600 hover:bg-sky-500 dark:bg-cyan-500 dark:hover:bg-cyan-400 text-white dark:text-slate-950 font-mono font-bold text-xs shadow-md shadow-sky-600/20 dark:shadow-cyan-950/30 transition-all shrink-0 group-hover:translate-x-0.5"
         >
-          <span>Browse All 50+ Projects</span>
+          <span>Browse All {ARCHIVE_PROJECTS.length} Projects</span>
           <ArrowRight className="w-4 h-4" />
         </Link>
       </div>

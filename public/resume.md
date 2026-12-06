@@ -6,14 +6,14 @@ Lahore, Pakistan | +92 326 6900001 | hello@hanzlaahmad.com
 ---
 
 ## PROFESSIONAL SUMMARY
-Results-driven Full-Stack & Systems Software Engineer with 4+ years of hands-on experience building production web platforms, deterministic Linux background daemons, and Generative AI agent systems. Proven expertise engineering type-safe architectures with Next.js 15, React 19, and TypeScript, building low-level Unix services with WebSockets and IPC, and deploying tamper-resistant database platforms with PostgreSQL and SQLite. Experienced in managing the entire software lifecycle from requirements synthesis to containerized Linux VPS deployment.
+Full-Stack & Systems Software Engineer building web platforms, Linux background services, and AI workflows. Experienced with type-safe architectures using Next.js, React, and TypeScript, low-level Unix services using WebSockets and IPC, and database-backed applications with PostgreSQL and SQLite. Work spans requirements, implementation, and deployment to Linux VPS environments.
 
 ---
 
 ## TECHNICAL SKILLS
 
 - **Languages:** TypeScript, JavaScript (ES6+), Python, C++, Java, Dart, SQL, Bash / Shell Scripting
-- **Frontend & Web Platforms:** Next.js 15 (App Router, Server Actions, RSC), React 19, Tailwind CSS, HTML5, CSS3, Vite, Responsive Design
+- **Frontend & Web Platforms:** Next.js (App Router, Server Actions, RSC), React, TypeScript, Tailwind CSS, HTML5, CSS3, Vite, Responsive Design
 - **Backend & APIs:** Node.js, Express.js, RESTful APIs, WebSockets, Prisma ORM, Microservices, Unix Domain Socket IPC
 - **Databases & Storage:** PostgreSQL, SQLite (WAL mode), MongoDB, Redis, Supabase, Cloud Firestore
 - **AI & Agentic Systems:** Google Gemini API, Claude API, LLM Function Calling, RAG (Retrieval-Augmented Generation), Prompt Engineering
@@ -25,20 +25,20 @@ Results-driven Full-Stack & Systems Software Engineer with 4+ years of hands-on 
 
 ### **HA Entertainment** | *Founder & Lead Systems Engineer*
 *Jun 2020 – Present | Lahore, Pakistan*
-- Architected and deployed full-stack digital media platforms and operational infrastructure serving active client workloads with sub-second response times.
-- Designed high-performance web frontends and microservices utilizing Next.js, React, Node.js, and TypeScript with strict type safety.
-- Provisioned and managed Linux VPS servers, configuring automated cron backups, Nginx reverse proxies, SSL/TLS, and systemd services with 99.9% uptime.
-- Directed continuous delivery (CI/CD) pipelines across Vercel and bare-metal environments, ensuring zero-downtime production deployments.
+- Architected and deployed full-stack digital media platforms and operational infrastructure for client workloads.
+- Designed web frontends and application services with Next.js, React, Node.js, and TypeScript.
+- Provisioned and managed Linux VPS servers, configuring automated backups, Nginx reverse proxies, SSL/TLS, and systemd services.
+- Directed continuous delivery pipelines across Vercel and Linux server environments.
 
 ### **MedBills MBS** | *Information Technology Administrator*
 *Nov 2025 – Oct 2026 | Lahore, Pakistan*
 - Administered core enterprise IT infrastructure, network security, and portal workflows supporting medical billing operations.
 - Enforced role-based access control (RBAC), end-to-end data encryption, and network firewall policies compliant with industry privacy standards.
-- Automated weekly database backups, system health monitoring scripts, and credential rotation protocols, resolving 100% of reported infrastructure tickets within SLA.
+- Automated database backups, system health monitoring scripts, and credential rotation protocols; supported infrastructure ticket resolution within SLA.
 
 ### **Ajwa Mart Sweets & Bakers** | *IT Systems & POS Specialist*
 *Jul 2021 – Present | Chichawatni, Pakistan*
-- Engineered Point-of-Sale (POS) synchronization and multi-branch retail inventory tracking across 140+ retail stock items.
+- Engineered Point-of-Sale (POS) synchronization and multi-branch retail inventory tracking.
 - Developed custom Shopify Liquid modules, optimizing checkout flow, cart performance, and responsive product catalog browsing.
 - Automated dual-shift end-of-day sales reconciliation workflows, eliminating discrepancies between register cash counts and inventory balances.
 
@@ -63,20 +63,19 @@ Results-driven Full-Stack & Systems Software Engineer with 4+ years of hands-on 
 - Architected dual-process daemon architecture with token-authenticated Unix Domain Socket IPC for secure command dispatching.
 - Implemented real-time bidirectional streaming of terminal stdout/stderr chunks with auto-reconnection and session persistence.
 
-### **ReqForge — AI Requirements Engineering & PRD Platform**
-*Next.js, React, TypeScript, Google Gemini 2.0 API, Tailwind CSS* | [GitHub](https://github.com/hanzlaahmadcheema/ReqForge)
-- Developed an AI Studio application that transforms ambiguous product briefs into structured, IEEE 830-compliant Software Requirement Specifications (SRS/PRD).
-- Designed multi-stage prompt orchestration pipelines with strict JSON schema validation and export capabilities (Markdown, PDF).
+### **ReqForge — AI Requirements Engineering Platform**
+*Next.js, TypeScript, Gemini API* | [GitHub](https://github.com/hanzlaahmadcheema/ReqForge)
+- The repository identifies this as an AI requirements engineering platform; its README does not currently document enough implementation detail to verify architecture or outcomes.
 
 ### **Franchise Expense Reconciliation System**
-*Node.js, Express.js, PostgreSQL, Prisma ORM, Tailwind CSS* | [GitHub](https://github.com/hanzlaahmadcheema/franchise-expense-system)
-- Built an enterprise operational accounting system deployed in production at Jazz Franchise 7301 for daily petty cash and expense reconciliation.
-- Structured tamper-resistant audit logs and shift closure verification, ensuring 100% financial accuracy across physical cash handoffs.
+*React, Vite, TypeScript, Firebase Authentication, Cloud Firestore, Firebase Functions* | [GitHub](https://github.com/hanzlaahmadcheema/franchise-expense-system)
+- Built an operational expense system with workbook import, daily activity, expenses, commissions, cash balances, reports, and backup workflows.
+- Used role-aware access and cloud persistence for shared franchise operations.
 
 ### **Pepsi Stock Balance Portal**
-*Next.js 15, React, TypeScript, Prisma ORM, SQLite / PostgreSQL* | [GitHub](https://github.com/hanzlaahmadcheema/pepsi-stock-balance)
-- Built a commercial beverage distribution and inventory reconciliation platform tracking delivery truck stock vs empty crate returns.
-- Implemented real-time batch reconciliation algorithms preventing inventory variance across warehouse dispatch cycles.
+*Next.js, React, TypeScript, Prisma ORM, SQLite / PostgreSQL* | [GitHub](https://github.com/hanzlaahmadcheema/pepsi-stock-balance)
+- Built route inventory workflows for dispatch, stock movement, returns, and variance reporting.
+- The repository documents SQLite and PostgreSQL support; measured accuracy and business impact are not reported.
 
 ### **whatsapp-widget-daemon**
 *Node.js, Baileys, Unix Domain Sockets, Linux IPC* | [GitHub](https://github.com/hanzlaahmadcheema/whatsapp-widget-daemon)
