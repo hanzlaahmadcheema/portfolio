@@ -316,6 +316,16 @@ export const DATA: ResumeData = {
       date: "Oct 2026",
     },
     {
+      issuer: "Google Cloud Skills Boost",
+      name: "Build Agents with Agent Development Kit (ADK)",
+      date: "2026",
+    },
+    {
+      issuer: "Google Cloud Skills Boost",
+      name: "Introduction to AI Agents",
+      date: "2026",
+    },
+    {
       issuer: "Cisco Networking Academy",
       name: "Python Essentials 1",
       date: "Oct 2026",
