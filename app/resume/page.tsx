@@ -116,6 +116,8 @@ VERIFIED CERTIFICATIONS & CREDENTIALS
   * Responsible AI: Applying AI Principles with Google Cloud (Oct 2026)
   * Introduction to Large Language Models (Oct 2026)
   * Introduction to Generative AI (Oct 2026)
+  * Build Agents with Agent Development Kit (ADK) (2026)
+  * Introduction to AI Agents (2026)
 - Cisco Networking Academy:
   * Python Essentials 1 (Oct 2026)
   * Python Essentials 2 (Nov 2026)
@@ -645,6 +647,8 @@ export default function ResumePage() {
                     <li>Responsible AI: Applying AI Principles with Google Cloud (Oct 2026)</li>
                     <li>Introduction to Large Language Models (Oct 2026)</li>
                     <li>Introduction to Generative AI (Oct 2026)</li>
+                    <li>Build Agents with Agent Development Kit (ADK) (2026)</li>
+                    <li>Introduction to AI Agents (2026)</li>
                   </ul>
                 </div>
                 <div>
