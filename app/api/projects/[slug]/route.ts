@@ -1,10 +1,20 @@
+import { buildApiErrorResponse, methodNotAllowedResponse } from "@/lib/api-error";
 import { getCaseStudy } from "@/lib/content";
 import { SITE_URL } from "@/lib/seo";
 
 export async function GET(_request: Request, { params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const study = getCaseStudy(slug);
-  if (!study) return Response.json({ error: "Project not found" }, { status: 404 });
+  if (!study) {
+    return buildApiErrorResponse({
+      status: 404,
+      code: "PROJECT_NOT_FOUND",
+      message: `No featured project matched slug "${slug}".`,
+      hint: "Fetch GET /api/projects to list all available project slugs.",
+      path: `/api/projects/${slug}`,
+      details: { slug },
+    });
+  }
 
   const { project } = study;
   return Response.json({
@@ -23,3 +33,20 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
     headers: { "Cache-Control": "public, max-age=3600, stale-while-revalidate=86400" },
   });
 }
+
+async function handleUnsupportedMethod(
+  request: Request,
+  { params }: { params: Promise<{ slug: string }> },
+) {
+  const { slug } = await params;
+  return methodNotAllowedResponse(
+    request.method,
+    ["GET", "HEAD", "OPTIONS"],
+    `/api/projects/${slug}`,
+  );
+}
+
+export const POST = handleUnsupportedMethod;
+export const PUT = handleUnsupportedMethod;
+export const PATCH = handleUnsupportedMethod;
+export const DELETE = handleUnsupportedMethod;

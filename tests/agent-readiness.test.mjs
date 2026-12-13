@@ -117,7 +117,7 @@ describe("Agent-readiness & AI SEO endpoints", () => {
     }
   });
 
-  it("negotiates text/markdown on discovery routes (/case-studies, /services, /articles, /tools)", async () => {
+  it("negotiates text/markdown on discovery routes (/case-studies, /services, /articles, /tools, /docs)", async () => {
     for (const path of [
       "/case-studies",
       "/case-studies/wa-agent-deterministic-whatsapp-control-plane",
@@ -126,6 +126,7 @@ describe("Agent-readiness & AI SEO endpoints", () => {
       "/articles",
       "/articles/deterministic-control-plane-for-cli-agents",
       "/tools",
+      "/docs",
     ]) {
       const res = await fetch(`${BASE_URL}${path}`, {
         headers: { Accept: "text/markdown" },
@@ -134,5 +135,103 @@ describe("Agent-readiness & AI SEO endpoints", () => {
       assert.match(res.headers.get("content-type") ?? "", /text\/markdown/i);
       assert.match(res.headers.get("vary") ?? "", /accept/i);
     }
+  });
+
+  it("publishes a valid OpenAPI 3.0.3 spec at /openapi.json with unique operationIds and schemas", async () => {
+    const res = await fetch(`${BASE_URL}/openapi.json`);
+    assert.equal(res.status, 200);
+    assert.match(res.headers.get("content-type") ?? "", /application\/json/i);
+    const spec = await res.json();
+    assert.equal(spec.openapi, "3.0.3");
+    assert.ok(spec.paths["/api/profile"]?.get?.operationId);
+    assert.ok(spec.paths["/api/projects"]?.get?.operationId);
+    assert.ok(spec.paths["/api/projects/{slug}"]?.get?.operationId);
+    assert.ok(spec.components?.schemas?.ApiErrorResponse);
+
+    const operationIds = Object.values(spec.paths)
+      .flatMap((pathItem) => Object.values(pathItem))
+      .map((op) => op.operationId)
+      .filter(Boolean);
+    assert.equal(new Set(operationIds).size, operationIds.length, "operationIds must be unique");
+  });
+
+  it("publishes an RFC 9727 API catalog at /.well-known/api-catalog", async () => {
+    const res = await fetch(`${BASE_URL}/.well-known/api-catalog`);
+    assert.equal(res.status, 200);
+    assert.match(res.headers.get("content-type") ?? "", /application\/linkset\+json/i);
+    const body = await res.json();
+    assert.ok(Array.isArray(body.linkset) && body.linkset.length >= 1);
+    const entry = body.linkset[0];
+    assert.match(entry["service-desc"]?.[0]?.href ?? "", /\/openapi\.json$/);
+    assert.match(entry["service-doc"]?.[0]?.href ?? "", /\/docs$/);
+  });
+
+  it("serves /docs with API title, heading, auth, endpoints, and examples, and links it from / and /llms.txt", async () => {
+    const [docsRes, homeRes, llmsRes] = await Promise.all([
+      fetch(`${BASE_URL}/docs`, { headers: { Accept: "text/html" } }),
+      fetch(`${BASE_URL}/`, { headers: { Accept: "text/html" } }),
+      fetch(`${BASE_URL}/llms.txt`),
+    ]);
+
+    assert.equal(docsRes.status, 200);
+    const docsHtml = await docsRes.text();
+    assert.match(docsHtml, /<title>Hanzla Ahmad API &amp; Agent Documentation<\/title>/);
+    assert.match(docsHtml, /<h1[^>]*>Hanzla Ahmad API &amp; Agent Documentation<\/h1>/);
+    assert.match(docsHtml, /Authentication/i);
+    assert.match(docsHtml, /\/api\/profile/);
+
+    assert.equal(homeRes.status, 200);
+    const homeHtml = await homeRes.text();
+    assert.match(homeHtml, /href="\/docs"/);
+    assert.match(homeHtml, /href="\/openapi\.json"/);
+    assert.match(homeHtml, /https:\/\/github\.com\/hanzlaahmadcheema/);
+
+    assert.equal(llmsRes.status, 200);
+    const llmsTxt = await llmsRes.text();
+    assert.match(llmsTxt, /\/docs/);
+    assert.match(llmsTxt, /\/openapi\.json/);
+    assert.match(llmsTxt, /\/\.well-known\/api-catalog/);
+  });
+
+  it("returns structured JSON error responses with code, message, and hint", async () => {
+    const notFoundSlug = await fetch(`${BASE_URL}/api/projects/nonexistent-slug`);
+    assert.equal(notFoundSlug.status, 404);
+    assert.match(notFoundSlug.headers.get("content-type") ?? "", /application\/json/i);
+    const slugBody = await notFoundSlug.json();
+    assert.equal(slugBody.error?.code, "PROJECT_NOT_FOUND");
+    assert.ok(slugBody.error?.message);
+    assert.ok(slugBody.error?.hint);
+
+    const badLimit = await fetch(`${BASE_URL}/api/projects?limit=invalid`);
+    assert.equal(badLimit.status, 400);
+    const badLimitBody = await badLimit.json();
+    assert.equal(badLimitBody.error?.code, "INVALID_QUERY_PARAMETER");
+    assert.ok(badLimitBody.error?.hint);
+
+    const unknownApi = await fetch(`${BASE_URL}/api/unknown-endpoint`);
+    assert.equal(unknownApi.status, 404);
+    const unknownApiBody = await unknownApi.json();
+    assert.equal(unknownApiBody.error?.code, "ENDPOINT_NOT_FOUND");
+
+    const methodNotAllowed = await fetch(`${BASE_URL}/api/profile`, { method: "POST" });
+    assert.equal(methodNotAllowed.status, 405);
+    assert.match(methodNotAllowed.headers.get("allow") ?? "", /GET/);
+    const methodBody = await methodNotAllowed.json();
+    assert.equal(methodBody.error?.code, "METHOD_NOT_ALLOWED");
+
+    const jsonNotFound = await fetch(`${BASE_URL}/__ora-json-404-probe`, {
+      headers: { Accept: "application/json" },
+    });
+    assert.equal(jsonNotFound.status, 404);
+    const jsonNotFoundBody = await jsonNotFound.json();
+    assert.equal(jsonNotFoundBody.error?.code, "ROUTE_NOT_FOUND");
+  });
+
+  it("supports query filtering on /api/projects", async () => {
+    const res = await fetch(`${BASE_URL}/api/projects?limit=2`);
+    assert.equal(res.status, 200);
+    const body = await res.json();
+    assert.equal(body.itemCount, 2);
+    assert.equal(body.projects.length, 2);
   });
 });

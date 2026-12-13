@@ -181,6 +181,9 @@ ${SERVICES.map((service) => `- [${service.title}](${SITE_URL}/services/${service
 - [Services](${SITE_URL}/services): Project-oriented engineering service pages.
 - [Engineering Articles](${SITE_URL}/articles): Original engineering notes grounded in documented project work.
 - [Interactive Tools](${SITE_URL}/tools): Local portfolio Q&A, job-description matcher, engineering graph, and reconciliation playground.
+- [API & Agent Documentation](${SITE_URL}/docs): Public API docs, authentication, endpoints, and structured JSON error format.
+- [OpenAPI 3.0.3 Spec](${SITE_URL}/openapi.json): Machine-readable OpenAPI specification with operationIds for function calling.
+- [API Catalog](${SITE_URL}/.well-known/api-catalog): RFC 9727 API catalog linkset.
 - [Structured Profile](${SITE_URL}/api/profile): JSON profile and contact data.
 - [Structured Projects](${SITE_URL}/api/projects): JSON index of featured project case studies.
 - [Privacy Policy](${SITE_URL}/privacy): Data handling and analytics disclosure.
@@ -264,6 +267,9 @@ ${ARTICLES.map((article) => `- [${article.title}](${SITE_URL}/articles/${article
 
 ## Structured Endpoints
 
+- API Documentation: ${SITE_URL}/docs
+- OpenAPI 3.0.3 Spec: ${SITE_URL}/openapi.json
+- API Catalog (RFC 9727): ${SITE_URL}/.well-known/api-catalog
 - Profile: ${SITE_URL}/api/profile
 - Featured projects: ${SITE_URL}/api/projects
 - Individual project: ${SITE_URL}/api/projects/{slug}
@@ -339,6 +345,9 @@ Reach out via email or LinkedIn listed below with your project goals, timeline, 
 - [Services](${SITE_URL}/services)
 - [Articles](${SITE_URL}/articles)
 - [Interactive Tools](${SITE_URL}/tools)
+- [API Documentation](${SITE_URL}/docs)
+- [OpenAPI Spec](${SITE_URL}/openapi.json)
+- [API Catalog](${SITE_URL}/.well-known/api-catalog)
 - [Profile JSON](${SITE_URL}/api/profile)
 - [Projects JSON](${SITE_URL}/api/projects)
 - [About](${SITE_URL}/about)
@@ -365,6 +374,9 @@ The requested path \`${pathname}\` does not exist on ${SITE_URL}.
 - [Services](${SITE_URL}/services)
 - [Articles](${SITE_URL}/articles)
 - [Interactive Tools](${SITE_URL}/tools)
+- [API Documentation](${SITE_URL}/docs)
+- [OpenAPI Spec](${SITE_URL}/openapi.json)
+- [API Catalog](${SITE_URL}/.well-known/api-catalog)
 - [Profile JSON](${SITE_URL}/api/profile)
 - [Projects JSON](${SITE_URL}/api/projects)
 - [Online Resume](${SITE_URL}/resume)

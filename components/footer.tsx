@@ -75,6 +75,20 @@ export function Footer() {
         >
           <span>llms-full.txt</span>
         </a>
+        <span className="text-slate-300 dark:text-slate-800">•</span>
+        <Link
+          href="/docs"
+          className="text-slate-600 dark:text-slate-400 hover:text-sky-600 dark:hover:text-cyan-400 font-mono"
+        >
+          <span>API Docs</span>
+        </Link>
+        <span className="text-slate-300 dark:text-slate-800">•</span>
+        <a
+          href="/openapi.json"
+          className="text-slate-600 dark:text-slate-400 hover:text-sky-600 dark:hover:text-cyan-400 font-mono"
+        >
+          <span>openapi.json</span>
+        </a>
       </div>
 
       <p className="text-slate-600 dark:text-slate-400">

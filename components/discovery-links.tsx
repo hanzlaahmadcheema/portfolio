@@ -6,6 +6,7 @@ const LINKS = [
   { href: "/services", title: "Engineering services", text: "Web platforms, AI workflows, Linux services, and operations systems." },
   { href: "/articles", title: "Engineering notes", text: "Practical writeups based on documented project work." },
   { href: "/tools", title: "Interactive tools", text: "Ask, compare, explore the graph, or test a reconciliation rule." },
+  { href: "/docs", title: "API & Agent Docs", text: "OpenAPI 3.0.3 spec, JSON endpoints, and structured error schemas." },
 ];
 
 export function DiscoveryLinks() {
