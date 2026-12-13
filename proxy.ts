@@ -11,26 +11,15 @@ const KNOWN_PAGE_ROUTES = new Set([
   "/case-studies",
   "/services",
   "/articles",
-  "/tools",
-  "/ask-my-portfolio",
-  "/job-matcher",
-  "/engineering-graph",
-  "/engineering-playground",
-  "/docs",
   "/nord",
 ]);
 
 const MARKDOWN_LINK_HEADER =
-  '</llms.txt>; rel="alternate"; type="text/markdown", </llms-full.txt>; rel="alternate"; type="text/markdown", </resume.md>; rel="alternate"; type="text/markdown", </openapi.json>; rel="service-desc"; type="application/openapi+json", </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json", </docs>; rel="service-doc"';
+  '</llms.txt>; rel="alternate"; type="text/markdown", </llms-full.txt>; rel="alternate"; type="text/markdown", </resume.md>; rel="alternate"; type="text/markdown"';
 
 function prefersMarkdown(acceptHeader: string | null): boolean {
   if (!acceptHeader) return false;
   return acceptHeader.toLowerCase().includes("text/markdown");
-}
-
-function prefersJson(acceptHeader: string | null): boolean {
-  if (!acceptHeader) return false;
-  return acceptHeader.toLowerCase().includes("application/json");
 }
 
 function isKnownRoute(pathname: string): boolean {
@@ -70,15 +59,6 @@ export function proxy(request: NextRequest) {
     );
   }
 
-  if (prefersJson(accept) && !isKnownRoute(pathname)) {
-    const requestHeaders = new Headers(request.headers);
-    requestHeaders.set("x-original-path", pathname);
-    return NextResponse.rewrite(
-      new URL("/api/json-not-found", request.url),
-      { request: { headers: requestHeaders } }
-    );
-  }
-
   const response = NextResponse.next();
   response.headers.append("Vary", "Accept");
   response.headers.append("Link", MARKDOWN_LINK_HEADER);
@@ -87,6 +67,6 @@ export function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
-    "/((?!api|\\.well-known|_next/static|_next/image|favicon.ico|sitemap\\.xml|robots\\.txt|llms\\.txt|llms-full\\.txt|resume\\.md|.*\\.(?:png|jpg|jpeg|gif|webp|svg|ico|pdf|woff2?|css|js|json|txt|xml)).*)",
+    "/((?!api|_next/static|_next/image|favicon.ico|sitemap\\.xml|robots\\.txt|llms\\.txt|llms-full\\.txt|resume\\.md|.*\\.(?:png|jpg|jpeg|gif|webp|svg|ico|pdf|woff2?|css|js|json|txt|xml)).*)",
   ],
 };

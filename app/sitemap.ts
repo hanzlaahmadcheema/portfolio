@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/seo";
 import { ARTICLES, CASE_STUDIES, SERVICES } from "@/lib/content";
 
-const LAST_CONTENT_UPDATE = "2026-12-13";
+const LAST_CONTENT_UPDATE = "2026-12-06";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -24,10 +24,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE_URL}/privacy`,
-      lastModified: LAST_CONTENT_UPDATE,
-    },
-    {
-      url: `${SITE_URL}/docs`,
       lastModified: LAST_CONTENT_UPDATE,
     },
     {
@@ -53,10 +49,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...ARTICLES.map(({ slug, publishedAt }) => ({
       url: `${SITE_URL}/articles/${slug}`,
       lastModified: publishedAt,
-    })),
-    ...["tools", "ask-my-portfolio", "job-matcher", "engineering-graph", "engineering-playground"].map((path) => ({
-      url: `${SITE_URL}/${path}`,
-      lastModified: LAST_CONTENT_UPDATE,
     })),
   ];
 }

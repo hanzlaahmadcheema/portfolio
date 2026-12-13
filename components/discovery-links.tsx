@@ -5,8 +5,6 @@ const LINKS = [
   { href: "/case-studies", title: "Case studies", text: "Architecture, tradeoffs, and repository evidence." },
   { href: "/services", title: "Engineering services", text: "Web platforms, AI workflows, Linux services, and operations systems." },
   { href: "/articles", title: "Engineering notes", text: "Practical writeups based on documented project work." },
-  { href: "/tools", title: "Interactive tools", text: "Ask, compare, explore the graph, or test a reconciliation rule." },
-  { href: "/docs", title: "API & Agent Docs", text: "OpenAPI 3.0.3 spec, JSON endpoints, and structured error schemas." },
 ];
 
 export function DiscoveryLinks() {
@@ -15,7 +13,7 @@ export function DiscoveryLinks() {
       <header className="border-b border-slate-200 pb-4 dark:border-slate-800">
         <p className="text-xs font-mono uppercase tracking-wider text-cyan-700 dark:text-cyan-300">Explore</p>
         <h2 id="discover-heading" className="mt-1 text-2xl sm:text-3xl font-bold">Go deeper into the work</h2>
-        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-400">Read project decisions, see the service approach, or try a small interactive example.</p>
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-400">Read project decisions or see the service approach.</p>
       </header>
       <div className="grid gap-3 sm:grid-cols-2">
         {LINKS.map((item) => <Link key={item.href} href={item.href} className="group rounded-xl border border-slate-200 bg-white/80 p-4 transition hover:border-cyan-500 dark:border-slate-800 dark:bg-[#0B101D]">

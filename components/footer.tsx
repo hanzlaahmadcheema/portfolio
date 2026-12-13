@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { DATA } from "@/data/resume";
-import { FileText, Download, Archive, BookOpen, Wrench, PenLine, Sparkles } from "lucide-react";
+import { FileText, Download, Archive, BookOpen, Wrench, PenLine } from "lucide-react";
 import { ARCHIVE_PROJECTS } from "@/data/archive";
 import { CopyrightYear } from "@/components/copyright-year";
 
@@ -46,8 +46,6 @@ export function Footer() {
         <span className="text-slate-300 dark:text-slate-800">•</span>
         <Link href="/articles" className="text-slate-600 dark:text-slate-400 hover:text-sky-600 dark:hover:text-cyan-400 flex items-center gap-1"><PenLine className="w-3.5 h-3.5" /><span>Articles</span></Link>
         <span className="text-slate-300 dark:text-slate-800">•</span>
-        <Link href="/tools" className="text-slate-600 dark:text-slate-400 hover:text-sky-600 dark:hover:text-cyan-400 flex items-center gap-1"><Sparkles className="w-3.5 h-3.5" /><span>Tools</span></Link>
-        <span className="text-slate-300 dark:text-slate-800">•</span>
         <Link
           href="/about"
           className="text-slate-600 dark:text-slate-400 hover:text-sky-600 dark:hover:text-cyan-400"
@@ -74,20 +72,6 @@ export function Footer() {
           className="text-slate-600 dark:text-slate-400 hover:text-sky-600 dark:hover:text-cyan-400 font-mono"
         >
           <span>llms-full.txt</span>
-        </a>
-        <span className="text-slate-300 dark:text-slate-800">•</span>
-        <Link
-          href="/docs"
-          className="text-slate-600 dark:text-slate-400 hover:text-sky-600 dark:hover:text-cyan-400 font-mono"
-        >
-          <span>API Docs</span>
-        </Link>
-        <span className="text-slate-300 dark:text-slate-800">•</span>
-        <a
-          href="/openapi.json"
-          className="text-slate-600 dark:text-slate-400 hover:text-sky-600 dark:hover:text-cyan-400 font-mono"
-        >
-          <span>openapi.json</span>
         </a>
       </div>
 
