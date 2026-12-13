@@ -658,5 +658,47 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
       "whatsapp-channels",
       "x-api"
     ]
+  },
+  {
+    "name": "ai-ci-lab",
+    "url": "https://github.com/hanzlaahmadcheema/ai-ci-lab",
+    "isPublic": true,
+    "language": "Python",
+    "description": "CI/CD and automated testing lab with Jenkins, pytest, ML, and performance test suites.",
+    "topics": [
+      "ci-cd",
+      "jenkins",
+      "pytest",
+      "python",
+      "testing"
+    ]
+  },
+  {
+    "name": "florariuM",
+    "url": "https://github.com/hanzlaahmadcheema/florariuM",
+    "isPublic": true,
+    "language": "HTML",
+    "description": "Single-file procedural 3D botanical atlas with 87 flower models in WebGL and Canvas fallback.",
+    "topics": [
+      "3d",
+      "creative-coding",
+      "html5",
+      "javascript",
+      "webgl"
+    ]
+  },
+  {
+    "name": "online-code-judge",
+    "url": "https://github.com/hanzlaahmadcheema/online-code-judge",
+    "isPublic": true,
+    "language": "Python",
+    "description": "Online Code Judge Platform with Sandboxed Docker Execution & AI Judge (BSCS-6 PBL).",
+    "topics": [
+      "ai-judge",
+      "docker",
+      "education",
+      "python",
+      "sandbox"
+    ]
   }
 ];
